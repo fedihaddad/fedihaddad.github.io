@@ -7,7 +7,7 @@ var audioBoothTranscript = null;
 const SENSOR_UPDATE_INTERVAL = 100; // ms
 const PARTICLE_COUNT_DESKTOP = 40;
 const PARTICLE_COUNT_MOBILE = 20;
-const LOADING_DELAY = 1500; // ms
+const LOADING_DELAY = 50; // ms
 
 // Translations object
 const translations = {
