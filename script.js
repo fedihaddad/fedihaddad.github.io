@@ -1015,6 +1015,27 @@ function initLanguageSwitcher() {
           element.style.animation = `fadeInUp 0.5s ease ${index * 0.05}s forwards`;
         }, 10);
       });
+
+      // Update CV download link according to selected language
+      const cvBtn = document.getElementById('cvDownloadBtn') || document.querySelector('a[download]');
+      if (cvBtn) {
+        const isEnglish = (lang === 'en');
+        const cvFileName = isEnglish ? 'FEDI_HADDAD_CV_AN.pdf' : 'FEDI_HADDAD_CV_FR.pdf';
+        cvBtn.setAttribute('href', cvFileName);
+        cvBtn.setAttribute('download', cvFileName);
+      }
+    }
+
+    // Ensure CV download link dynamically adapts on click
+    const cvBtn = document.getElementById('cvDownloadBtn') || document.querySelector('a[download]');
+    if (cvBtn) {
+      cvBtn.addEventListener('click', () => {
+        const currentLang = localStorage.getItem('language') || 'fr';
+        const isEnglish = (currentLang === 'en');
+        const cvFileName = isEnglish ? 'FEDI_HADDAD_CV_AN.pdf' : 'FEDI_HADDAD_CV_FR.pdf';
+        cvBtn.setAttribute('href', cvFileName);
+        cvBtn.setAttribute('download', cvFileName);
+      });
     }
   } catch (error) {
     console.error('Error initializing language switcher:', error);
