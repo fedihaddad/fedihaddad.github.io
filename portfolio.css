@@ -947,272 +947,16 @@ body[data-theme="light"] #navbar {
 }
 
 /* 5 Core Pillars Tabbed System */
-.axel-pillars-section {
-  margin-top: 1rem;
-}
-.axel-pillars-heading {
-  text-align: center;
-  margin-bottom: 2rem;
-}
-.axel-pillars-heading h3 {
-  font-family: var(--font-heading);
-  font-size: 1.8rem;
-  font-weight: 800;
-  color: var(--text-main);
-  margin-bottom: 0.4rem;
-}
-.axel-pillars-heading p {
-  color: var(--text-muted);
-  font-size: 0.95rem;
-}
-
-.axel-tabs-nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 2rem;
-}
-.axel-tab-btn {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--border-subtle);
-  color: var(--text-muted);
-  font-size: 0.86rem;
-  font-weight: 600;
-  padding: 0.65rem 1.25rem;
-  border-radius: var(--radius-full);
-  cursor: pointer;
-  transition: var(--transition);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-.axel-tab-btn:hover {
-  background: rgba(99, 102, 241, 0.1);
-  color: var(--text-main);
-  border-color: rgba(99, 102, 241, 0.3);
-}
-.axel-tab-btn.active {
-  background: var(--grad-primary);
-  color: #ffffff;
-  border-color: transparent;
-  box-shadow: 0 4px 15px var(--primary-glow);
-}
-
-.axel-tab-pane {
-  display: none;
-  animation: fadeIn 0.4s ease;
-}
-.axel-tab-pane.active {
-  display: block;
-}
-
-.pillar-detail-card {
-  background: rgba(15, 23, 42, 0.65);
-  border: 1px solid var(--border-glow);
-  border-radius: var(--radius-lg);
-  padding: 2.25rem;
-  box-shadow: var(--shadow-md);
-}
-.pillar-card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 1.25rem;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-.pillar-card-title {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-}
-.pillar-card-title i {
-  font-size: 1.75rem;
-  color: var(--cyan);
-}
-.pillar-card-title h4 {
-  font-family: var(--font-heading);
-  font-size: 1.4rem;
-  font-weight: 700;
-  color: var(--text-main);
-}
-.pillar-number-tag {
-  font-family: var(--font-heading);
-  font-size: 0.85rem;
-  font-weight: 800;
-  color: var(--primary-light);
-  background: rgba(99, 102, 241, 0.12);
-  border: 1px solid rgba(99, 102, 241, 0.25);
-  padding: 0.3rem 0.85rem;
-  border-radius: var(--radius-full);
-}
-.pillar-card-desc {
-  color: var(--text-muted);
-  font-size: 1rem;
-  line-height: 1.75;
-  margin-bottom: 1.75rem;
-}
-.pillar-points-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
-  margin-bottom: 1.75rem;
-}
-.pillar-point-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.75rem;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 0.85rem 1rem;
-}
-.pillar-point-item i {
-  color: var(--cyan);
-  font-size: 1rem;
-  margin-top: 3px;
-}
-.pillar-point-item strong {
-  display: block;
-  font-size: 0.88rem;
-  color: var(--text-main);
-  margin-bottom: 0.15rem;
-}
-.pillar-point-item span {
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  line-height: 1.4;
-}
-.pillar-tech-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
 
 /* Engineering Challenges & Learning Cards */
-.axel-insights-wrapper {
-  margin-top: 2.5rem;
-  margin-bottom: 2.5rem;
-  position: relative;
-}
-
-.mobile-swipe-hint {
-  display: none;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  font-size: 0.76rem;
-  font-family: var(--font-mono);
-  color: var(--cyan);
-  background: rgba(6, 182, 212, 0.08);
-  border: 1px solid rgba(6, 182, 212, 0.25);
-  padding: 0.35rem 0.85rem;
-  border-radius: 9999px;
-  margin: 0 auto 0.85rem auto;
-  width: fit-content;
-  text-align: center;
-  animation: pulseHint 2.5s infinite;
-}
 
 @keyframes pulseHint {
   0%, 100% { opacity: 0.85; transform: scale(1); }
   50% { opacity: 1; transform: scale(1.03); }
 }
 
-.axel-insights-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-}
-
-.axel-insight-box {
-  background: rgba(255, 255, 255, 0.025);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 1.5rem;
-  transition: transform var(--transition-normal), border-color var(--transition-normal);
-}
-
-.axel-insight-box:hover {
-  transform: translateY(-2px);
-}
-
-.axel-insight-box.challenge {
-  border-left: 3px solid var(--gold);
-}
-
-.axel-insight-box.outcome {
-  border-left: 3px solid var(--cyan);
-}
-
-.axel-insight-box h4 {
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
-  font-weight: 700;
-  margin-bottom: 0.65rem;
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-}
-
-.axel-insight-box.challenge h4 { color: var(--gold); }
-.axel-insight-box.outcome h4 { color: var(--cyan); }
-
-.axel-insight-box p {
-  color: var(--text-muted);
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-
 /* Mobile horizontal scrolling for insights cards */
 @media (max-width: 768px) {
-  .mobile-swipe-hint {
-    display: inline-flex;
-  }
-
-  .axel-insights-grid {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    gap: 1rem;
-    padding-bottom: 1rem;
-    padding-left: 0.25rem;
-    padding-right: 0.25rem;
-    scrollbar-width: thin;
-    scrollbar-color: var(--cyan) rgba(255, 255, 255, 0.05);
-  }
-
-  .axel-insights-grid::-webkit-scrollbar {
-    height: 5px;
-  }
-
-  .axel-insights-grid::-webkit-scrollbar-track {
-    background: rgba(255, 255, 255, 0.04);
-    border-radius: 9999px;
-  }
-
-  .axel-insights-grid::-webkit-scrollbar-thumb {
-    background: var(--cyan);
-    border-radius: 9999px;
-  }
-
-  .axel-insight-box {
-    flex: 0 0 88%;
-    min-width: 88%;
-    max-width: 88%;
-    scroll-snap-align: start;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-  }
-}
-
-.axel-bottom-actions {
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
-  flex-wrap: wrap;
-  margin-top: 2rem;
 }
 
 /* Friendly Mascot Floating Tooltip */
@@ -1224,7 +968,7 @@ body[data-theme="light"] #navbar {
 }
 .friendly-mascot-tooltip {
   position: absolute;
-  bottom: 75px;
+  bottom: 78px;
   right: 0;
   width: auto;
   white-space: nowrap;
@@ -1298,163 +1042,6 @@ body[data-theme="light"] #navbar {
   50% { transform: rotate(10deg); }
   60% { transform: rotate(0deg); }
   100% { transform: rotate(0deg); }
-}
-
-/* ==========================================================================
-   LIVE IOT TELEMETRY SIMULATOR WIDGET
-   ========================================================================== */
-.telemetry-container {
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-lg);
-  padding: 2.25rem;
-  box-shadow: var(--shadow-lg);
-  margin-bottom: 4rem;
-  backdrop-filter: blur(16px);
-  position: relative;
-  overflow: hidden;
-}
-.telemetry-container::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, #6366f1, #06b6d4, #10b981);
-}
-
-.telemetry-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-bottom: 1.75rem;
-  padding-bottom: 1.25rem;
-  border-bottom: 1px solid var(--border-subtle);
-}
-.telemetry-title-badge {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  font-family: var(--font-heading);
-  font-size: 1.25rem;
-  font-weight: 700;
-}
-.telemetry-title-badge i { color: var(--cyan); }
-.telemetry-live-pill {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.35rem 0.85rem;
-  border-radius: var(--radius-full);
-  background: rgba(16, 185, 129, 0.12);
-  border: 1px solid rgba(16, 185, 129, 0.3);
-  color: var(--emerald);
-  font-size: 0.82rem;
-  font-weight: 700;
-}
-.telemetry-pulse-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--emerald);
-  box-shadow: 0 0 8px var(--emerald);
-  animation: pulse-ring 1.5s infinite;
-}
-
-.telemetry-cards-row {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
-  margin-bottom: 1.75rem;
-}
-.telem-card {
-  background: rgba(255, 255, 255, 0.025);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 1.25rem;
-  transition: var(--transition);
-}
-.telem-card:hover {
-  background: rgba(255, 255, 255, 0.05);
-  border-color: var(--border-glow);
-  transform: translateY(-2px);
-}
-.telem-card-label {
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  color: var(--text-dim);
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-}
-.telem-card-val {
-  font-family: var(--font-heading);
-  font-size: 1.85rem;
-  font-weight: 800;
-  color: var(--text-main);
-  display: flex;
-  align-items: baseline;
-  gap: 0.25rem;
-}
-.telem-unit {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--text-muted);
-}
-
-.telemetry-foot {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border-subtle);
-}
-.telemetry-stream-box {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  font-size: 0.85rem;
-  color: var(--text-muted);
-}
-.telemetry-code {
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  background: rgba(0, 0, 0, 0.4);
-  border: 1px solid var(--border-subtle);
-  color: #38bdf8;
-  padding: 0.4rem 0.85rem;
-  border-radius: var(--radius-sm);
-}
-.telemetry-relay-btn {
-  background: rgba(99, 102, 241, 0.15);
-  border: 1px solid var(--primary);
-  color: #ffffff;
-  padding: 0.55rem 1.15rem;
-  border-radius: var(--radius-md);
-  font-weight: 600;
-  font-size: 0.88rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  cursor: pointer;
-  transition: var(--transition);
-}
-.telemetry-relay-btn:hover {
-  background: var(--primary);
-  box-shadow: 0 4px 15px var(--primary-glow);
-}
-.telemetry-relay-btn.active {
-  background: var(--emerald);
-  border-color: var(--emerald);
-  box-shadow: 0 4px 15px var(--emerald-glow);
 }
 
 /* ==========================================================================
@@ -2426,8 +2013,9 @@ footer a {
   position: fixed;
   bottom: 24px;
   right: 24px;
-  width: 60px;
-  height: 60px;
+  width: 72px;
+  height: 72px;
+  padding: 0;
   border-radius: 50%;
   background: var(--grad-primary);
   border: 2px solid rgba(255, 255, 255, 0.2);
@@ -2445,6 +2033,17 @@ footer a {
   transform: scale(1.08) translateY(-3px);
   box-shadow: 0 15px 40px var(--primary-glow);
 }
+.chatbot-avatar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+.chatbot-avatar-small {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
 .chatbot-pulse {
   position: absolute;
   inset: -4px;
@@ -2457,12 +2056,12 @@ footer a {
 
 .chatbot {
   position: fixed;
-  bottom: 95px;
+  bottom: 108px;
   right: 24px;
   width: 390px;
   max-width: calc(100vw - 36px);
   height: 560px;
-  max-height: calc(100vh - 120px);
+  max-height: calc(100vh - 132px);
   background: #0d1527;
   border: 1px solid var(--border-glow);
   border-radius: var(--radius-lg);
@@ -2639,27 +2238,6 @@ footer a {
 @keyframes spin { to { transform: rotate(360deg); } }
 
 /* RTL Support */
-body[dir="rtl"] {
-  direction: rtl;
-  text-align: right;
-}
-body[dir="rtl"] .hero-grid,
-body[dir="rtl"] .axel-grid,
-body[dir="rtl"] .contact-grid {
-  text-align: right;
-}
-body[dir="rtl"] .timeline-modern::before {
-  left: auto;
-  right: 20px;
-}
-body[dir="rtl"] .timeline-card-item {
-  padding-left: 0;
-  padding-right: 55px;
-}
-body[dir="rtl"] .timeline-pin {
-  left: auto;
-  right: 10px;
-}
 
 /* ==========================================================================
    COMPREHENSIVE LIGHT THEME SYSTEM (THEME: BLANC / WHITE)
@@ -2868,94 +2446,6 @@ body[data-theme="light"] .axel-screen-frame .kinematic-step.active {
 }
 body[data-theme="light"] .axel-screen-frame .vision-tag-label {
   color: #000000 !important;
-}
-body[data-theme="light"] .pillar-detail-card {
-  background: #ffffff;
-  border-color: rgba(99, 102, 241, 0.2);
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
-}
-body[data-theme="light"] .pillar-card-title h4 {
-  color: #0f172a;
-}
-body[data-theme="light"] .pillar-card-desc {
-  color: #334155;
-}
-body[data-theme="light"] .pillar-point-item {
-  background: #f8fafc;
-  border-color: rgba(15, 23, 42, 0.08);
-}
-body[data-theme="light"] .pillar-point-item strong {
-  color: #0f172a;
-}
-body[data-theme="light"] .pillar-point-item span {
-  color: #475569;
-}
-body[data-theme="light"] .axel-tab-btn {
-  background: #f1f5f9;
-  border-color: rgba(15, 23, 42, 0.1);
-  color: #475569;
-}
-body[data-theme="light"] .axel-tab-btn:hover {
-  background: rgba(99, 102, 241, 0.08);
-  color: #0f172a;
-}
-body[data-theme="light"] .axel-tab-btn.active {
-  background: var(--grad-primary);
-  color: #ffffff;
-}
-body[data-theme="light"] .axel-insight-box {
-  background: #f8fafc;
-  border-color: rgba(15, 23, 42, 0.1);
-}
-body[data-theme="light"] .axel-insight-box p {
-  color: #334155;
-}
-
-/* Telemetry Section in Light Mode */
-body[data-theme="light"] .telemetry-container {
-  background: #ffffff;
-  border-color: rgba(15, 23, 42, 0.1);
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
-}
-body[data-theme="light"] .telemetry-head {
-  border-bottom-color: rgba(15, 23, 42, 0.08);
-}
-body[data-theme="light"] .telemetry-title-badge span {
-  color: #0f172a;
-}
-body[data-theme="light"] .telemetry-card {
-  background: #f8fafc;
-  border-color: rgba(15, 23, 42, 0.08);
-}
-body[data-theme="light"] .telemetry-card-val {
-  color: #0f172a;
-}
-body[data-theme="light"] .telemetry-card-label {
-  color: #64748b;
-}
-body[data-theme="light"] .telemetry-raw-box {
-  background: #080d1a !important;
-  color: #38bdf8 !important;
-  border: 1px solid rgba(56, 189, 248, 0.3) !important;
-  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.4);
-}
-body[data-theme="light"] #telemetryRawStream {
-  color: #38bdf8 !important;
-}
-body[data-theme="light"] .telemetry-relay-btn {
-  background: rgba(99, 102, 241, 0.08);
-  border: 1px solid rgba(99, 102, 241, 0.3);
-  color: var(--primary);
-  font-weight: 700;
-}
-body[data-theme="light"] .telemetry-relay-btn:hover {
-  background: var(--primary);
-  color: #ffffff;
-}
-body[data-theme="light"] .telemetry-relay-btn.active {
-  background: var(--grad-gold);
-  color: #ffffff;
-  border-color: transparent;
 }
 
 /* Skills Section in Light Mode */
@@ -3441,8 +2931,6 @@ body[data-theme="light"] .modal-tags-grid .tech-tag:hover {
   0% { box-shadow: 0 2px 10px rgba(245, 158, 11, 0.15); }
   100% { box-shadow: 0 4px 20px rgba(245, 158, 11, 0.4); }
 }
-
-/* Live Telemetry Pills */
 .axel-live-hardware-pills {
   display: flex;
   flex-wrap: wrap;
@@ -3567,178 +3055,14 @@ body[data-theme="light"] .modal-tags-grid .tech-tag:hover {
 }
 
 /* 3. The 5 Core Engineering Pillars Section */
-.axel-pillars-section {
-  border-top: 1px solid var(--border);
-  padding-top: 2.5rem;
-}
-
-.axel-pillars-heading {
-  text-align: center;
-  margin-bottom: 1.75rem;
-}
-
-.axel-pillars-heading h3 {
-  font-size: 1.45rem;
-  font-weight: 700;
-  color: var(--text-primary);
-  margin-bottom: 0.4rem;
-}
-
-.axel-pillars-heading p {
-  font-size: 0.92rem;
-  color: var(--text-secondary);
-}
 
 /* Pillars Tabs Bar */
-.axel-tabs-nav {
-  display: flex;
-  gap: 0.5rem;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-bottom: 1.75rem;
-}
-
-.axel-tab-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.65rem 1.15rem;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  color: var(--text-secondary);
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all var(--transition-fast);
-}
-
-.axel-tab-btn:hover {
-  background: rgba(6, 182, 212, 0.08);
-  border-color: var(--cyan);
-  color: var(--cyan);
-}
-
-.axel-tab-btn.active {
-  background: linear-gradient(135deg, rgba(6, 182, 212, 0.2), rgba(139, 92, 246, 0.15));
-  border-color: var(--cyan);
-  color: #ffffff;
-  box-shadow: 0 4px 15px rgba(6, 182, 212, 0.2);
-}
-
-.axel-tab-btn i {
-  color: var(--cyan);
-}
 
 /* Tab Panes */
-.axel-tab-pane {
-  display: none;
-  animation: tabFadeIn 0.35s ease;
-}
-
-.axel-tab-pane.active {
-  display: block;
-}
 
 @keyframes tabFadeIn {
   from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: translateY(0); }
-}
-
-.pillar-detail-card {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 2rem;
-}
-
-.pillar-card-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1rem;
-}
-
-.pillar-card-title {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-
-.pillar-card-title i {
-  font-size: 1.4rem;
-  color: var(--cyan);
-}
-
-.pillar-card-title h4 {
-  font-size: 1.18rem;
-  font-weight: 700;
-  color: var(--text-primary);
-}
-
-.pillar-number-tag {
-  font-size: 0.75rem;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  padding: 0.25rem 0.65rem;
-  border-radius: 9999px;
-  background: rgba(6, 182, 212, 0.1);
-  border: 1px solid rgba(6, 182, 212, 0.3);
-  color: var(--cyan);
-}
-
-.pillar-card-desc {
-  font-size: 0.95rem;
-  line-height: 1.65;
-  color: var(--text-secondary);
-  margin-bottom: 1.75rem;
-}
-
-.pillar-points-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.25rem;
-  margin-bottom: 1.75rem;
-}
-
-.pillar-point-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.85rem;
-  padding: 1rem;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-}
-
-.pillar-point-item i {
-  font-size: 1.25rem;
-  color: var(--cyan);
-  margin-top: 0.15rem;
-  flex-shrink: 0;
-}
-
-.pillar-point-item div {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-}
-
-.pillar-point-item strong {
-  font-size: 0.88rem;
-  color: var(--text-primary);
-}
-
-.pillar-point-item span {
-  font-size: 0.8rem;
-  color: var(--text-tertiary);
-  line-height: 1.4;
-}
-
-.pillar-tech-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
 }
 
 .tech-chip {
@@ -3807,153 +3131,9 @@ body[data-theme="light"] .live-pill {
   color: #334155;
 }
 
-body[data-theme="light"] .axel-tab-btn {
-  background: #ffffff;
-  border-color: rgba(15, 23, 42, 0.1);
-  color: #334155;
-}
-
-body[data-theme="light"] .axel-tab-btn.active {
-  background: linear-gradient(135deg, rgba(6, 182, 212, 0.15), rgba(139, 92, 246, 0.15));
-  border-color: #0284c7;
-  color: #0369a1;
-}
-
-body[data-theme="light"] .pillar-detail-card {
-  background: #f8fafc;
-  border-color: rgba(15, 23, 42, 0.08);
-}
-
-body[data-theme="light"] .pillar-card-title h4 {
-  color: #0f172a;
-}
-
-body[data-theme="light"] .pillar-card-desc {
-  color: #334155;
-}
-
-body[data-theme="light"] .pillar-point-item {
-  background: #ffffff;
-  border-color: rgba(15, 23, 42, 0.08);
-}
-
-body[data-theme="light"] .pillar-point-item strong {
-  color: #0f172a;
-}
-
-body[data-theme="light"] .pillar-point-item span {
-  color: #64748b;
-}
-
 /* Multi-Tier ROS 2 Communication Architecture Card */
-.axel-arch-tiers-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-  background: rgba(15, 23, 42, 0.65);
-  border: 1px solid rgba(6, 182, 212, 0.25);
-  border-radius: var(--radius-lg);
-  padding: 1.5rem;
-  margin: 1.5rem 0;
-  box-shadow: inset 0 0 20px rgba(6, 182, 212, 0.05);
-}
-
-.arch-tier-block {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 1rem 1.25rem;
-  transition: all var(--transition-fast);
-}
-
-.arch-tier-block:hover {
-  transform: translateX(4px);
-  border-color: var(--cyan);
-}
-
-.tier-badge {
-  font-size: 0.68rem;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  color: var(--cyan);
-  margin-bottom: 0.25rem;
-}
-
-.tier-title {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--text-primary);
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 0.25rem;
-}
-
-.tier-title i {
-  color: var(--cyan);
-}
-
-.tier-desc {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  font-family: var(--font-mono);
-}
-
-.arch-tier-connector {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  font-size: 0.78rem;
-  font-family: var(--font-mono);
-  color: #38bdf8;
-  padding: 0.35rem 0;
-}
-
-.arch-tier-connector code {
-  background: rgba(6, 182, 212, 0.15);
-  padding: 0.15rem 0.45rem;
-  border-radius: 4px;
-  color: var(--cyan);
-  font-weight: 700;
-}
-
-.tier-ros2 {
-  border-color: rgba(139, 92, 246, 0.3);
-}
-
-.tier-ros2 .tier-badge, .tier-ros2 .tier-title i {
-  color: var(--violet);
-}
-
-.tier-hw {
-  border-color: rgba(245, 158, 11, 0.3);
-}
-
-.tier-hw .tier-badge, .tier-hw .tier-title i {
-  color: var(--gold);
-}
 
 /* Light Theme Overrides for Architecture Tier Card */
-body[data-theme="light"] .axel-arch-tiers-card {
-  background: #f8fafc;
-  border-color: rgba(15, 23, 42, 0.1);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
-}
-
-body[data-theme="light"] .arch-tier-block {
-  background: #ffffff;
-  border-color: rgba(15, 23, 42, 0.08);
-}
-
-body[data-theme="light"] .tier-title {
-  color: #0f172a;
-}
-
-body[data-theme="light"] .tier-desc {
-  color: #475569;
-}
 
 /* ==========================================================================
    DEFINITIVE MASTER RESPONSIVE SYSTEM (2026 AUDITED - 320PX TO 992PX)
@@ -3999,9 +3179,6 @@ img, video, canvas, svg {
   .metrics-grid {
     grid-template-columns: repeat(2, 1fr) !important;
   }
-  .telemetry-cards-row {
-    grid-template-columns: repeat(2, 1fr) !important;
-  }
   .skills-grid-4 {
     grid-template-columns: repeat(2, 1fr) !important;
   }
@@ -4029,9 +3206,6 @@ img, video, canvas, svg {
   .axel-deck-actions {
     justify-content: center !important;
     width: 100% !important;
-  }
-  .pillar-points-grid {
-    grid-template-columns: 1fr !important;
   }
 }
 
@@ -4416,187 +3590,8 @@ img, video, canvas, svg {
   }
 
   /* 5 Engineering Pillars Tabs: Fluid Swipe */
-  .axel-pillars-section {
-    padding-top: 1.5rem !important;
-    width: 100% !important;
-  }
-  .axel-pillars-heading h3 {
-    font-size: 1.2rem !important;
-  }
-  .axel-pillars-heading p {
-    font-size: 0.82rem !important;
-  }
-  .axel-tabs-nav {
-    display: flex !important;
-    flex-wrap: nowrap !important;
-    overflow-x: auto !important;
-    -webkit-overflow-scrolling: touch !important;
-    scroll-snap-type: x mandatory !important;
-    scrollbar-width: none !important;
-    gap: 0.45rem !important;
-    padding: 0.25rem 0.25rem 0.75rem !important;
-    justify-content: flex-start !important;
-    margin-bottom: 1.25rem !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-  .axel-tabs-nav::-webkit-scrollbar { display: none !important; }
-  .axel-tab-btn {
-    flex: 0 0 auto !important;
-    scroll-snap-align: start !important;
-    white-space: nowrap !important;
-    font-size: 0.78rem !important;
-    padding: 0.48rem 0.85rem !important;
-  }
-  .pillar-detail-card {
-    padding: 1.15rem 0.85rem !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-  .pillar-card-header {
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    gap: 0.4rem !important;
-  }
-  .pillar-card-title {
-    align-items: flex-start !important;
-    gap: 0.5rem !important;
-  }
-  .pillar-card-title h4 {
-    font-size: 1rem !important;
-    line-height: 1.35 !important;
-  }
-  .pillar-card-desc {
-    font-size: 0.86rem !important;
-    line-height: 1.6 !important;
-    margin-bottom: 1rem !important;
-  }
-  .pillar-points-grid {
-    grid-template-columns: 1fr !important;
-    gap: 0.65rem !important;
-    width: 100% !important;
-    margin-bottom: 1.25rem !important;
-  }
-  .pillar-point-item {
-    padding: 0.75rem 0.8rem !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-    min-width: 0 !important;
-  }
-  .pillar-point-item strong {
-    font-size: 0.84rem !important;
-  }
-  .pillar-point-item span {
-    font-size: 0.76rem !important;
-    line-height: 1.45 !important;
-    word-break: break-word !important;
-  }
-  .axel-arch-tiers-card {
-    padding: 0.85rem !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-  .arch-tier-block {
-    padding: 0.85rem !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-  .tier-title {
-    font-size: 0.88rem !important;
-    flex-wrap: wrap !important;
-  }
-  .tier-desc {
-    font-size: 0.76rem !important;
-    word-break: break-word !important;
-  }
-  .arch-tier-connector {
-    font-size: 0.72rem !important;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-  }
 
   /* Horizontal Swipe Carousel for Insights */
-  .mobile-swipe-hint {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 0.4rem !important;
-    font-size: 0.75rem !important;
-    color: var(--cyan) !important;
-    margin-bottom: 0.5rem !important;
-  }
-  .axel-insights-grid {
-    display: flex !important;
-    overflow-x: auto !important;
-    scroll-snap-type: x mandatory !important;
-    -webkit-overflow-scrolling: touch !important;
-    scrollbar-width: none !important;
-    gap: 0.85rem !important;
-    padding: 0.25rem 0.25rem 0.85rem !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-  .axel-insights-grid::-webkit-scrollbar { display: none !important; }
-  .axel-insights-grid .axel-insight-card,
-  .axel-insights-grid .axel-insight-box {
-    flex: 0 0 88% !important;
-    min-width: 88% !important;
-    max-width: 88% !important;
-    scroll-snap-align: center !important;
-    box-sizing: border-box !important;
-    padding: 1.15rem 0.95rem !important;
-  }
-
-  /* Telemetry Live Simulator */
-  .telemetry-grid {
-    padding: 1.25rem 0.85rem !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-  .telemetry-header {
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    gap: 0.6rem !important;
-    margin-bottom: 1rem !important;
-    width: 100% !important;
-  }
-  .telemetry-cards-row {
-    grid-template-columns: 1fr !important;
-    gap: 0.65rem !important;
-    width: 100% !important;
-  }
-  .telem-card {
-    padding: 0.85rem 0.95rem !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-  .telem-card-val {
-    font-size: 1.5rem !important;
-  }
-  .telemetry-foot {
-    flex-direction: column !important;
-    align-items: stretch !important;
-    gap: 0.75rem !important;
-    width: 100% !important;
-  }
-  .telemetry-stream-box {
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-  .telemetry-code {
-    width: 100% !important;
-    max-width: 100% !important;
-    font-size: 0.72rem !important;
-    word-break: break-all !important;
-    white-space: pre-wrap !important;
-    box-sizing: border-box !important;
-    padding: 0.5rem !important;
-  }
-  .telemetry-relay-btn {
-    width: 100% !important;
-    min-height: 48px !important;
-    justify-content: center !important;
-  }
 
   /* Skills & Technologies */
   .skills-grid-4 {
@@ -4833,11 +3828,11 @@ img, video, canvas, svg {
     z-index: 10001 !important;
   }
   .chatbot-toggle-floating {
-    width: 50px !important;
-    height: 50px !important;
+    width: 60px !important;
+    height: 60px !important;
   }
   .friendly-mascot-tooltip {
-    bottom: 60px !important;
+    bottom: 80px !important;
     right: 0 !important;
     max-width: calc(100vw - 32px) !important;
     padding: 0.45rem 0.75rem !important;
@@ -4897,8 +3892,5 @@ img, video, canvas, svg {
   .hero-avatar-wrapper {
     width: 105px !important;
     height: 105px !important;
-  }
-  .telem-card-val {
-    font-size: 1.35rem !important;
   }
 }

@@ -14,7 +14,6 @@ const translations = {
   fr: {
     'nav.home': 'Accueil',
     'nav.axel': 'Robot AXEL',
-    'nav.telemetry': 'Télémétrie IoT',
     'nav.skills': 'Compétences',
     'nav.projects': 'Projets',
     'nav.experience': 'Expérience',
@@ -112,7 +111,6 @@ const translations = {
   en: {
     'nav.home': 'Home',
     'nav.axel': 'AXEL Robot',
-    'nav.telemetry': 'IoT Telemetry',
     'nav.skills': 'Skills',
     'nav.projects': 'Projects',
     'nav.experience': 'Experience',
@@ -206,104 +204,6 @@ const translations = {
     'contact.form.message': 'Message',
     'contact.form.send': 'Send message',
     'footer.copyright': '© 2026 Fedi Haddad. All rights reserved. Designed with passion.'
-  },
-  ar: {
-    'nav.home': 'الرئيسية',
-    'nav.axel': 'الروبوت AXEL',
-    'nav.telemetry': 'مراقبة IoT الحية',
-    'nav.skills': 'المهارات',
-    'nav.projects': 'المشاريع',
-    'nav.experience': 'الخبرة',
-    'nav.education': 'التعليم',
-    'nav.blog': 'المدونة',
-    'nav.achievements': 'الإنجازات',
-    'nav.contact': 'الاتصال',
-    'hero.subtitle': 'مطور إنترنت الأشياء والأنظمة المدمجة',
-    'hero.description': 'شغوف بالذكاء الاصطناعي والروبوتات، أصمم حلولاً مبتكرة تربط العالم المادي بالرقمي مع التركيز على التأثير الاجتماعي.',
-    'hero.contact': 'اتصل بي',
-    'hero.download': 'تحميل السيرة الذاتية',
-    'about.title': 'من أنا',
-    'about.bio1': 'شغوف بالتكنولوجيات الحديثة مع خبرة 3 سنوات في تطوير حلول إنترنت الأشياء (IoT). تشمل خبرتي الأنظمة المدمجة، الذكاء الاصطناعي والروبوتات، مع تركيز خاص على التطبيقات ذات التأثير الاجتماعي الإيجابي.',
-    'about.bio2': 'أؤمن بشدة أن التكنولوجيا يجب أن تخدم الإنسانية، ولهذا أركز على تطوير حلول مستدامة وسهلة الاستخدام تحسن حياة المستخدمين بشكل ملموس.',
-    'stats.projects': 'مشاريع منجزة',
-    'stats.experience': 'سنوات الخبرة',
-    'stats.awards': 'جوائز الابتكار',
-    'skills.title': 'المهارات الأساسية',
-    'skills.heading': 'المهارات',
-    'skills.subtitle': 'خبرة تقنية متنوعة في خدمة الابتكار',
-    'skills.cat1': 'البرمجة',
-    'skills.cat2': 'الأنظمة المدمجة',
-    'skills.cat3': 'الاتصال وإنترنت الأشياء',
-    'skills.cat4': 'الذكاء الاصطناعي والروبوتات',
-    'projects.heading': 'المشاريع',
-    'projects.subtitle': 'اكتشف أبرز أعمالي وإنجازاتي',
-    'projects.pfe.title': 'الروبوت شبه البشري الذكي AXEL',
-    'projects.pfe.desc': 'تصميم وتطوير روبوت شبه بشري ذكي ومرن يعتمد على نظام ROS2 والذكاء الاصطناعي والرؤية الحاسوبية (مشروع تخرج في DigiGrowing).',
-    'projects.p1.title': 'نظام مراقبة الصحة عبر إنترنت الأشياء',
-    'projects.p1.desc': 'منصة متكاملة لمراقبة المؤشرات الحيوية في الوقت الفعلي مع تنبيهات ذكية ولوحة تحكم طبية متقدمة.',
-    'projects.p2.title': 'روبوت الملاحة الذاتي',
-    'projects.p2.desc': 'روبوت ذكي قادر على التنقل بشكل مستقل وتجنب العقبات ورسم الخرائط (SLAM) في الوقت الفعلي.',
-    'projects.p3.title': 'ذكاء اصطناعي لتشخيص أمراض النباتات',
-    'projects.p3.desc': 'نموذج تعلم عميق (CNN) مطور عبر TensorFlow قادر على الكشف التلقائي عن أمراض النباتات واقتراح العلاج عبر لوحة تحكم تفاعلية.',
-    'projects.p4.title': 'منزل ذكي ثلاثي الطوابق',
-    'projects.p4.desc': 'نظام منزلي ذكي متكامل بمرآب RFID، مطبخ ذكي (كشف الحرارة/الغاز/اللهب)، شرفة آلية (حماية الملابس عند المطر)، مصعد 3 طوابق، ولوحة تحكم للجوال.',
-    'projects.p5.title': 'سيارة ذاتية بالموجات فوق الصوتية',
-    'projects.p5.desc': 'سيارة روبوتية فائقة السرعة مع تجنب العقبات، مسح يمين/يسار لاختيار المسار الأمثل وملاحة ذاتية فورية.',
-    'projects.p6.title': 'سيارة متحكم بها عبر البلوتوث',
-    'projects.p6.desc': 'سيارة روبوتية متحكم بها عبر الهاتف الذكي باستخدام وحدة HC-05 Bluetooth وتطبيق جوال للتحكم في السرعة والاتجاه.',
-    'projects.filter.all': 'جميع المشاريع',
-    'projects.filter.robotics': 'الروبوتات ونظام ROS2',
-    'projects.filter.iot': 'إنترنت الأشياء والأنظمة المدمجة',
-    'projects.filter.ai': 'الذكاء الاصطناعي والتعلم العميق',
-    'projects.filter.web': 'الويب وتكنولوجيا التعليم',
-    'projects.more': 'عرض المزيد من المشاريع',
-    'experience.heading': 'الخبرة المهنية',
-    'experience.subtitle': 'مسيرتي المهنية في بيئة التكنولوجيا والابتكار',
-    'experience.exp1.role': 'مطور روبوتات وذكاء اصطناعي (مشروع تخرج)',
-    'experience.exp1.company': 'DigiGrowing',
-    'experience.exp1.desc': 'تصميم وتطوير روبوت شبه بشري ذكي AXEL. دمج نظام ROS2 ومكتبة MoveIt، الرؤية الحاسوبية، ومعالجة اللغة الطبيعية عبر Gemini API.',
-    'experience.exp2.role': 'مطور إنترنت الأشياء وفول ستاك (تدريب)',
-    'experience.exp2.company': 'QuetraTech',
-    'experience.exp2.desc': 'تطوير نظام متكامل لإدارة الوصول عبر RFID. إنشاء لوحة التحكم التفاعلية باستخدام React/Node.js ونظام الدفع والفوترة.',
-    'education.heading': 'التعليم والشهادات',
-    'education.subtitle': 'المسار الأكاديمي والشهادات المهنية',
-    'education.edu1.title': 'بكالوريوس هندسة الحاسوب: إنترنت الأشياء والأنظمة المدمجة',
-    'education.edu1.school': 'المعهد العالي للإعلامية بالمهدية (ISIMA)',
-    'education.edu1.desc': 'دراسة أكاديمية متخصصة في إنترنت الأشياء، الأنظمة المدمجة والذكاء الاصطناعي في ISIMA، تكللت بالتخرج ومناقشة مشروع الروبوت AXEL.',
-    'education.edu1.status': 'تخرج في يونيو 2026',
-    'education.edu2.title': 'بكالوريا في علوم الإعلامية',
-    'education.edu2.school': 'المدرسة الثانوية',
-    'education.edu2.desc': 'دراسة أساسية في الخوارزميات، البرمجة، قواعد البيانات وتكنولوجيات الويب.',
-    'education.edu2.status': 'حاصل عليها',
-    'blog.heading': 'المدونة والأخبار',
-    'blog.subtitle': 'مشاركة المعرفة وآخر أخبار التكنولوجيا',
-    'blog.b1.title': 'مقدمة في نظام ROS2 للروبوتات المتنقلة',
-    'blog.b1.desc': 'اكتشف أساسيات ROS2، بنيته البرمجية وكيفية استخدامه في مشاريع الروبوتات ذاتية القيادة.',
-    'blog.b2.title': 'تأمين أجهزة إنترنت الأشياء باستخدام AWS IoT Core',
-    'blog.b2.desc': 'دليل عملي لتطبيق الحماية الرقمية، الشهادات الأمنية وقواعد البيانات على منصة AWS.',
-    'blog.b3.title': 'الذكاء الاصطناعي المدمج: تشغيل النماذج على المعالجات الدقيقة',
-    'blog.b3.desc': 'كيفية تحسين وتدريب الشبكات العصبية الخفيفة (TinyML) لتشغيلها على معالجات ESP32 أو STM32.',
-    'blog.read': 'اقرأ المقال',
-    'achievements.heading': 'الإنجازات والنشاطات',
-    'achievements.subtitle': 'الجوائز والتكريمات والعمل التطوعي',
-    'achievements.prize.title': 'المركز الأول - مسابقة أفضل مشروع تخرج',
-    'achievements.prize.desc': 'الفوز بالمركز الأول في مسابقة الابتكار السنوية لجامعة ISIMA عن تصميم وتطوير الروبوت شبه البشري AXEL.',
-    'achievements.a1': 'عضو نشط في منظمة Enactus (2024-2025)',
-    'achievements.a2': 'متطوع ومنشط - ورشات الروبوتات للأطفال (جمعية PNL والاتحاد الأوروبي)',
-    'achievements.a3': 'مساهم في المشاريع المفتوحة لإنترنت الأشياء والروبوتات',
-    'contact.heading': 'اتصل بي',
-    'contact.subtitle': 'لا تتردد في الاتصال بي لمناقشة فرص العمل أو التعاون المشترك',
-    'contact.stay': 'ابق على اتصال',
-    'contact.email.label': 'البريد الإلكتروني',
-    'contact.phone.label': 'الهاتف',
-    'contact.location.label': 'العنوان',
-    'contact.location.value': 'تونس، تونس',
-    'contact.form.name': 'الاسم الكامل',
-    'contact.form.email': 'البريد الإلكتروني',
-    'contact.form.subject': 'الموضوع',
-    'contact.form.message': 'الرسالة',
-    'contact.form.send': 'إرسال الرسالة',
-    'footer.copyright': '© 2026 فادي حداد. جميع الحقوق محفوظة. صمم بشغف للابتكار.'
   }
 };
 
@@ -350,11 +250,8 @@ document.addEventListener('DOMContentLoaded', function () {
     // Project Detail Modal
     initProjectModal();
 
-    // Interactive IoT Telemetry Simulator
-    initTelemetrySimulator();
 
-    // AXEL 5-Pillar Tabs & Friendly Mascot
-    initAxelTabs();
+    // Friendly Mascot
     initFriendlyMascot();
 
   } catch (error) {
@@ -511,12 +408,12 @@ function initChatbot() {
       const systemInstruction = `
 You are the Virtual Assistant for Fedi Haddad. Never mention the underlying AI model name.
 Fedi Haddad is an IoT & Embedded Systems Developer passionate about AI and robotics based in Tunis, Tunisia.
-Always respond in the same language as the user's message (French, English, or Arabic).
+Always respond in the same language as the user's message (French or English).
 Be polite, concise, professional, and helpful (maximum 2 short paragraphs).
 Speak in the third person as Fedi's AI assistant (e.g. "Fedi a développé...", "Fedi est spécialisé en...").
 
 Fedi's Key Information:
-- Role: IoT & Embedded Systems Developer / Computer Engineer
+- Role: IoT & Embedded Systems Developer
 - Education: currently studying for a "Mastère Expert Réseau" (networks, since 2026); Licence in IoT & Embedded Systems from ISIMA (Graduated June 2026), Baccalaureate in Computer Science (2023).
 - Flagship Project: AXEL Robot (June 2026 PFE at DigiGrowing) - Modular intelligent semi-humanoid robot with ROS2, Computer Vision, MoveIt, NLP / Gemini API. Won 1st Prize for Best Project at ISIMA Innovation Competition.
 - EdTech & Web Platform: BideyaBoost (bideyaboost.tn) - Interactive educational orientation and career guidance platform for Tunisian students developed with Next.js, React, TypeScript, Tailwind CSS and AWS Cloud.
@@ -642,7 +539,7 @@ Fedi's Key Information:
           embedded: `⚡ Systèmes Embarqués & Hardware:\n• Microcontrôleurs : ESP32 (WiFi/BLE), STM32 (ARM Cortex), Arduino Uno/Mega, Raspberry Pi 4.\n• Conception et câblage électronique, capteurs industriels (ultrasons, RFID, gaz, température, LIDAR).\n• FPGA et architectures matérielles.`,
           projects: `🚀 Projets majeurs:\n1️⃣ Robot AXEL (PFE DigiGrowing) - ROS2 & IA (1er Prix)\n2️⃣ Plateforme BideyaBoost (bideyaboost.tn) - Orientation & EdTech\n3️⃣ Surveillance Santé IoT (MQTT & ESP32)\n4️⃣ Maison Intelligente 3 Étages (Arduino + ESP32 + RFID)\n5️⃣ IA Diagnostic Plantes (CNN/TensorFlow)\n6️⃣ Robot Autonome SLAM & Navigation`,
           experience: `💼 Expérience de Fedi:\n• DigiGrowing (2026): Développeur Robotique & IA (Robot AXEL)\n• QuetraTech (2025): Développeur IoT & Full-Stack (Système RFID & Facturation)`,
-          education: `🎓 Formation:\n• Mastère Expert Réseau (en cours, depuis 2026)\n• Licence IoT & Systèmes Embarqués - ISIMA (Diplômé Juin 2026)\n• Baccalauréat en Informatique (2023)\n• Certifié Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
+          education: `🎓 Formation:\n• Mastère Expert Réseau (en cours, depuis 2026)\n• Licence IoT & Systèmes Embarqués - ISIMA (Diplômé Juin 2026, mention Très Bien, PFE : 19,5/20)\n• Baccalauréat en Informatique (2023)\n• Certifié Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
           certifications: `🏆 Certifications obtenues:\n• Certified Hashgraph Developer (The Hashgraph Association, Déc 2024)\n• Multi-GPU Deep Learning & Fundamentals (NVIDIA DLI, 2025)\n• AWS IoT Core Certification (Amazon Web Services, 2024)\n• Membre Actif Enactus Tunisia (2024-2025)`,
           contact: `📧 Contactez Fedi:\n• Email: fedihaddad76@gmail.com\n• Téléphone: +216 58 666 779\n• Localisation: Tunis, Tunisie\n• LinkedIn: linkedin.com/in/fedi-haddad-aa59aa243/`,
           default: `Je suis l'assistant IA de Fedi. Posez-moi des questions sur ses compétences en IoT, son robot AXEL, ses projets ou son contact !`
@@ -658,26 +555,10 @@ Fedi's Key Information:
           embedded: `⚡ Embedded Systems:\n• Hardware: ESP32, STM32 ARM Cortex, Arduino Uno/Mega, Raspberry Pi.\n• Sensors: LIDAR, ultrasonic, RFID RC522, gas/temp, motor drivers.\n• FPGA and digital electronics.`,
           projects: `🚀 Major Projects:\n1️⃣ Semi-Humanoid Robot AXEL (1st Prize Winner)\n2️⃣ BideyaBoost Platform (bideyaboost.tn) - EdTech & Career Guidance\n3️⃣ IoT Health Monitoring (MQTT & ESP32)\n4️⃣ 3-Floor Smart House (RFID, ESP32)\n5️⃣ Plant Disease AI (CNN)\n6️⃣ Autonomous SLAM Mobile Robot`,
           experience: `💼 Experience:\n• DigiGrowing (2026): Robotics & AI Developer\n• QuetraTech (2025): IoT & Full-Stack Developer`,
-          education: `🎓 Education:\n• Master's-level program, Network Expert - "Mastère Expert Réseau" (in progress, since 2026)\n• Bachelor's in IoT & Embedded Systems - ISIMA (2026)\n• Certified Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
+          education: `🎓 Education:\n• Master's-level program, Network Expert - "Mastère Expert Réseau" (in progress, since 2026)\n• Bachelor's in IoT & Embedded Systems - ISIMA (2026, with honours "Très Bien", final project: 19.5/20)\n• Certified Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
           certifications: `🏆 Certifications:\n• Certified Hashgraph Developer (The Hashgraph Association, Dec 2024)\n• Multi-GPU Deep Learning & Fundamentals (NVIDIA DLI, 2025)\n• AWS IoT Core (Amazon Web Services, 2024)\n• Active Enactus Member (2024-2025)`,
           contact: `📧 Contact Fedi:\n• Email: fedihaddad76@gmail.com\n• Phone: +216 58 666 779\n• Location: Tunis, Tunisia`,
           default: `I am Fedi's AI Assistant. Ask me about his IoT skills, AXEL robot, projects, or contact info!`
-        },
-        ar: {
-          intro: `أنا المساعد الذكي لفادي حداد. فادي مطور إنترنت الأشياء والأنظمة المدمجة خريج جامعة ISIMA ومصمم روبوت AXEL الفائز بالمركز الأول! 🚀`,
-          axel: `🤖 روبوت AXEL هو المشروع الرائد لفادي (مشروع التخرج في DigiGrowing)!\n• روبوت شبه بشري ذكي ومرن مبني على نظام ROS2 ومكتبة MoveIt.\n• دمج الرؤية الحاسوبية (OpenCV) ومعالجة اللغة والذكاء التوليدي (Gemini API).\n• فائز بـ 🏆 المركز الأول في مسابقة الابتكار السنوية لجامعة ISIMA.`,
-          skills: `🎯 مهارات فادي:\n• الأنظمة المدمجة: Arduino, ESP32, STM32, Raspberry Pi\n• إنترنت الأشياء: MQTT, LoRaWAN, BLE, AWS IoT Core\n• الروبوتات والذكاء الاصطناعي: ROS2, MoveIt, TensorFlow, Computer Vision\n• البرمجة: C/C++, Python, JavaScript, Java, Go, Rust`,
-          programming: `💻 لغات البرمجة:\n• C/C++: برمجة الأنظمة المدمجة وبروتوكولات ROS2 المباشرة.\n• Python: التعلم العميق (TensorFlow)، الرؤية الحاسوبية ومعالجة البيانات.\n• JavaScript: لوحات التحكم التفاعلية وNode.js.\n• Java, Rust & Go: الخوارزميات والأنظمة الموزعة.`,
-          iot: `📡 إنترنت الأشياء والاتصال:\n• البروتوكولات: MQTT, LoRaWAN, BLE, Zigbee, WiFi.\n• الحوسبة السحابية: AWS IoT Core، إدارة الأجهزة وتدفق البيانات الحية.\n• الحلول: المنازل الذكية، التحكم بالوصول ومراقبة الصحة.`,
-          ai: `🧠 الذكاء الاصطناعي والرؤية الحاسوبية:\n• نموذج CNN للكشف التلقائي عن أمراض النباتات.\n• رؤية حاسوبية في الوقت الفعلي عبر OpenCV لتجنب العوائق وتتبع الأجسام.\n• التفاعل الصوتي الذكي باستخدام نماذج Gemini.`,
-          robotics: `🦾 الروبوتات ونظام ROS2:\n• روبوت AXEL شبه البشري باستخدام ROS 2 Jazzy وMoveIt.\n• روبوت الملاحة الذاتي وتقنية SLAM مع مستشعر LIDAR.\n• حساب المسارات والتحكم الميكانيكي في الأذرع.`,
-          embedded: `⚡ الأنظمة المدمجة والمعالجات:\n• المتحكمات: ESP32, STM32, Arduino, Raspberry Pi 4.\n• أجهزة الاستشعار: RFID, LIDAR, غاز, حرارة, محركات خطوية.\n• دوائر FPGA والإلكترونيات الرقمية.`,
-          projects: `🚀 أبرز المشاريع:\n1️⃣ روبوت شبه بشري AXEL (فائز بالمركز الأول)\n2️⃣ منصة BideyaBoost (bideyaboost.tn) - التوجيه الجامعي وتكنولوجيا التعليم\n3️⃣ نظام مراقبة الصحة IoT (MQTT و ESP32)\n4️⃣ منزل ذكي بـ 3 طوابق (RFID + ESP32)\n5️⃣ ذكاء اصطناعي لتشخيص النباتات\n6️⃣ روبوت ملاحة ذاتية SLAM`,
-          experience: `💼 الخبرة:\n• DigiGrowing (2026): مطور روبوتات وذكاء اصطناعي\n• QuetraTech (2025): مطور IoT وفول ستاك`,
-          education: `🎓 التعليم:\n• ماجستير مهني خبير شبكات - Mastère Expert Réseau (قيد الدراسة منذ 2026)\n• بكالوريوس إنترنت الأشياء والأنظمة المدمجة - ISIMA (2026)\n• شهادات معتمدة: Hashgraph, NVIDIA DLI, AWS IoT Core`,
-          certifications: `🏆 الشهادات المهنية:\n• مطور معتمد Hedera Hashgraph (ديسمبر 2024)\n• شهادات معهد NVIDIA للتعلم العميق (2025)\n• شهادة AWS IoT Core الاحترافية (2024)\n• عضو نشط في منظمة Enactus (2024-2025)`,
-          contact: `📧 اتصل بفادي:\n• البريد: fedihaddad76@gmail.com\n• الهاتف: \u2066+216 58 666 779\u2069`,
-          default: `أنا مساعد فادي الذكي. اسألني عن مهاراته، روبوت AXEL، مشاريعه أو معلومات التواصل!`
         }
       };
       return responses[lang][type] || responses['fr'][type];
@@ -885,9 +766,7 @@ function initStatCounters() {
             if (!numEl) return;
             const text = numEl.textContent.trim();
 
-            if (text.includes('15+')) {
-              animateCounter(numEl, 0, 15, '+', 1200);
-            } else if (text.includes('4+')) {
+            if (text.includes('4+')) {
               animateCounter(numEl, 0, 4, '+', 1000);
             } else {
               numEl.style.transition = 'transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.5s ease';
@@ -973,10 +852,12 @@ function initLanguageSwitcher() {
   try {
     const languageButtons = document.querySelectorAll('.language-btn');
     const languageSelector = document.querySelector('.language-selector');
-    const body = document.body;
 
     // Load saved language or default to French
-    const savedLang = localStorage.getItem('language') || 'fr';
+    // (visitors who had chosen a language that no longer exists go back to French)
+    const storedLang = localStorage.getItem('language');
+    const savedLang = translations[storedLang] ? storedLang : 'fr';
+    localStorage.setItem('language', savedLang);
     setLanguage(savedLang);
 
     // Mobile dropdown toggle
@@ -1027,13 +908,6 @@ function initLanguageSwitcher() {
           btn.classList.add('active');
         }
       });
-
-      // Update body direction for Arabic
-      if (lang === 'ar') {
-        body.setAttribute('dir', 'rtl');
-      } else {
-        body.setAttribute('dir', 'ltr');
-      }
 
       // Update all translatable elements
       const elements = document.querySelectorAll('[data-i18n]');
@@ -1121,7 +995,7 @@ const projectDetailsData = {
     category: "Robotique, ROS 2 Jazzy, Electron 3D & IA Multilingue",
     image: "logo_axel.webp",
     status: "Système Validé & Opérationnel (1er Prix)",
-    role: "Software Developer · AI & Robotics Engineer",
+    role: "Développeur Logiciel, IA & Robotique",
     org: "DigiGrowing / ISIMA (Mahdia, Tunisie)",
     arch: "23 DOF • ROS 2 Jazzy & Electron Desktop",
     cpu: "Raspberry Pi 5 (Quad ARM @ 2.4GHz)",
@@ -1144,10 +1018,10 @@ const projectDetailsData = {
       "Contrôleurs PWM PCA9685 I2C",
       "Alimentation Industrielle Dédiée 5V / 10A"
     ],
-    challenge: "Coordonner des technologies hétérogènes aux responsabilités distinctes : intégrer une application desktop Electron communicant via WebSockets à faible latence (< 80ms) avec ROS 2 Jazzy, gérer les reconnexions résilientes par nom d'hôte (ws://axel.local:9090), rendre un modèle 3D interactif sous Three.js tout en traitant les flux de vision et la voix dialectale en direct.",
+    challenge: "Coordonner des technologies hétérogènes aux responsabilités distinctes : intégrer une application desktop Electron communicant via WebSockets à faible latence avec ROS 2 Jazzy, gérer les reconnexions résilientes par nom d'hôte (ws://axel.local:9090), rendre un modèle 3D interactif sous Three.js tout en traitant les flux de vision et la voix dialectale en direct.",
     solution: "Conception d'une architecture distribuée découplée : MoveIt 2 et RViz gèrent la cinématique inverse et la simulation d'évitement d'obstacles, ROSBridge assure le pont WebSocket asynchrone, Three.js restitue la posture 3D et les trajectoires planifiées, et un pipeline OpenCV/NLP traite les flux de perception sans impacter la cadence cinématique.",
     specs: ["Electron Desktop App", "React & TypeScript", "Tailwind CSS", "Three.js 3D Visualisation", "ROS 2 Jazzy", "ROSBridge WebSocket", "ws://axel.local:9090", "MoveIt 2 & RViz", "23 DOF Architecture", "Pick & Place Autonome", "Raspberry Pi 5", "Python & C++", "OpenCV Vision & Pose (17 Pts)", "Voix Darija Tunisienne 🇹🇳"],
-    metrics: "🥇 1er Prix Compétition pour Meilleur Projet PFE • 23 Degrés de Liberté opérationnels • Latence WebSocket < 80ms • Endpoint ws://axel.local:9090 résilient • Précision NLP Darija 94%.",
+    metrics: "🥇 1er Prix Compétition pour Meilleur Projet PFE • Architecture 23 DOF sous ROS 2 Jazzy • Note du PFE : 19,5/20 • Reconnexion automatique au robot.",
     githubUrl: "https://github.com/fedihaddad/robot_studio"
   },
   bideyaboost: {
@@ -1179,10 +1053,10 @@ const projectDetailsData = {
       "Réseau de Distribution Mondial CDN",
       "Domaine Officiel : bideyaboost.tn"
     ],
-    challenge: "Créer une expérience fluide et inclusive capable de guider des milliers d'étudiants à travers des flux d'orientation complexes, tout en intégrant des tests interactifs scorés, une gestion trilingue (FR/AR/EN) et des temps de chargement instantanés sur mobile et desktop.",
+    challenge: "Créer une expérience fluide et inclusive capable de guider les étudiants à travers des flux d'orientation complexes, tout en intégrant des tests interactifs scorés, une gestion trilingue (FR/AR/EN) et des temps de chargement courts sur mobile et desktop.",
     solution: "Adoption d'une architecture Next.js / TypeScript modulaire, d'un design system fluide sous Tailwind CSS avec adaptation ergonomique mobile, et déploiement sur une infrastructure cloud AWS résiliente assurant performance et haute disponibilité.",
     specs: ["Next.js", "React", "TypeScript", "Tailwind CSS", "AWS Cloud", "Tests Psychométriques", "Orientation Académique", "Mentorat", "Trilingue (FR/AR/EN)", "bideyaboost.tn"],
-    metrics: "Plateforme déployée et active (bideyaboost.tn) • Milliers d'étudiants accompagnés • Performance Lighthouse > 90 • Score psychométrique instantané.",
+    metrics: "Plateforme en ligne : bideyaboost.tn • Trois langues (FR/AR/EN) • Tests d'orientation avec résultat immédiat.",
     siteUrl: "https://bideyaboost.tn"
   },
   sante: {
@@ -1190,7 +1064,7 @@ const projectDetailsData = {
     badge: "IoT Médical & Cloud",
     category: "IoT & Systèmes Embarqués",
     image: "sante.webp",
-    status: "Télémétrie Médicale Validée",
+    status: "Prototype IoT Santé",
     role: "Développeur IoT Embarqué",
     org: "Projet Médical R&D",
     arch: "ESP32, MQTT/TLS & Node.js",
@@ -1200,7 +1074,7 @@ const projectDetailsData = {
     description: "Station connectée de télésurveillance médicale portable permettant la capture continue des signes vitaux (pouls cardiaque, saturation en oxygène SpO2, température corporelle) avec détection automatique d'anomalies et alertes d'urgence.",
     requirements: [
       "Mesure continue et non-invasive des constantes vitales : SpO2, fréquence cardiaque et température cutanée.",
-      "Transmission sans fil sécurisée chiffrée de bout en bout conforme aux exigences de confidentialité médicale.",
+      "Transmission sans fil sécurisée et chiffrée (MQTT over TLS).",
       "Détection instantanée des arythmies et désaturations d'oxygène avec émission d'alertes soignants automatiques."
     ],
     archDetail: "Le microcontrôleur ESP32 échantillonne les capteurs biomédicaux via bus I2C et One-Wire. Les trames physiologiques sont horodatées, filtrées numériquement et publiées via MQTT sécurisé over TLS sur un broker cloud relié à une API Node.js et dashboard React.",
@@ -1211,10 +1085,10 @@ const projectDetailsData = {
       "Écran OLED 0.96\" I2C",
       "Batterie LiPo 3.7V + Circuit TP4056"
     ],
-    challenge: "Garantir la fiabilité absolue de la transmission des données physiologiques critiques en temps réel sous contraintes de bande passante et d'autonomie énergétique.",
+    challenge: "Assurer une transmission fiable des données physiologiques critiques en temps réel sous contraintes de bande passante et d'autonomie énergétique.",
     solution: "Mise en œuvre du protocole MQTT sécurisé over TLS avec un microcontrôleur ESP32 basse consommation, combiné à un serveur Node.js et une interface médicale responsive en React pour le personnel soignant.",
     specs: ["ESP32", "C / C++ Embarqué", "FreeRTOS", "MAX30102", "DS18B20", "MQTT / TLS", "Node.js", "React", "Alertes Webhooks"],
-    metrics: "Latence de transmission < 150ms • Autonomie sur batterie > 18h • Précision oxymétrie de pouls SpO2 ±1.5%.",
+    metrics: "Mesure du pouls, de la SpO2 et de la température • Envoi chiffré MQTT/TLS • Tableau de bord React avec alertes.",
     githubUrl: null
   },
   robot: {
@@ -1222,18 +1096,18 @@ const projectDetailsData = {
     badge: "Navigation Autonome",
     category: "Robotique & ROS",
     image: "robot.webp",
-    status: "SLAM 2D & Navigation Validés",
-    role: "Ingénieur Robotique Mobile",
+    status: "SLAM 2D & Navigation Autonome",
+    role: "Développeur Robotique Mobile",
     org: "R&D Robotique Autonome",
     arch: "ROS 2 Nav2, RPLIDAR 360°",
     cpu: "Raspberry Pi 4 (Quad ARM Cortex-A72)",
     proto: "ROS 2 Topics, UART Série, Wi-Fi",
-    validation: "SLAM 2D Loop Closure Validé",
+    validation: "Cartographie & Navigation 2D",
     description: "Robot mobile à deux roues motrices et roulette folle capable d'explorer de manière autonome des environnements intérieurs inconnus grâce à un LIDAR à 360 degrés et des caméras de profondeur.",
     requirements: [
       "Exploration autonome et cartographie vectorielle 2D en temps réel d'environnements intérieurs inconnus.",
       "Navigation point-à-point avec calcul de trajectoire optimal et évitement d'obstacles dynamiques.",
-      "Fermeture de boucle (Loop Closure) robuste sans dérive odométrique sur longues distances."
+      "Fermeture de boucle (Loop Closure) pour limiter la dérive odométrique."
     ],
     archDetail: "Pipeline ROS 2 Nav2 orchestrant la localisation et cartographie simultanée (Cartographer / SLAM Toolbox). Le capteur RPLIDAR 360° génère le scan laser 2D, fusionné à l'odométrie des encodeurs de roue via un filtre de Kalman étendu (EKF).",
     hardwareList: [
@@ -1245,9 +1119,9 @@ const projectDetailsData = {
       "Batterie Li-Ion 12V 3000mAh"
     ],
     challenge: "Évitement d'obstacles dynamiques et génération en direct d'une carte vectorielle 2D sans perte de localisation (problème du loop closure).",
-    solution: "Mise en œuvre de l'algorithme Gmapping et de la pile de navigation ROS (Nav2). Fusion de données odométriques et laser scan LIDAR pour un positionnement décimétrique précis.",
+    solution: "Mise en œuvre de l'algorithme Gmapping et de la pile de navigation ROS (Nav2). Fusion de données odométriques et laser scan LIDAR pour le positionnement du robot.",
     specs: ["Raspberry Pi 4", "RPLIDAR 360°", "ROS Navigation (Nav2)", "SLAM Gmapping", "OpenCV", "Python", "TF2", "RViz"],
-    metrics: "Précision cartographique < 3cm • Vitesse de navigation autonome 0.4 m/s • Taux de succès navigation 98%.",
+    metrics: "Cartographie 2D en temps réel • Navigation point à point • Évitement d'obstacles.",
     githubUrl: null
   },
   agriculture: {
@@ -1255,17 +1129,17 @@ const projectDetailsData = {
     badge: "Deep Learning & Vision",
     category: "IA & Deep Learning",
     image: "agriculture.webp",
-    status: "Modèle Précision 95.4% Déployé",
-    role: "Ingénieur Machine Learning",
+    status: "Modèle de Classification Entraîné",
+    role: "Développeur IA & Machine Learning",
     org: "Projet Agro-Tech",
     arch: "CNN TensorFlow / MobileNetV2",
     cpu: "Station GPU CUDA + Inférence WebGL",
     proto: "REST API, JSON, HTTPS",
-    validation: "Précision > 95% Validée",
+    validation: "Code source disponible sur GitHub",
     description: "Application intelligente basée sur un réseau de neurones convolutif (CNN) entraîné sur des milliers d'images foliaires pour détecter et classifier automatiquement les maladies végétales à partir d'une simple photo.",
     requirements: [
-      "Classification automatique de 14 pathologies foliaires sur cultures maraîchères et fruitières.",
-      "Temps d'inférence < 200ms sur terminal mobile ou navigateur sans équipement GPU client.",
+      "Classification automatique des maladies foliaires sur cultures maraîchères et fruitières.",
+      "Inférence légère sur terminal mobile ou navigateur sans équipement GPU client.",
       "Génération automatique de fiches de recommandations agronomiques et traitements biologiques."
     ],
     archDetail: "Réseau neuronal convolutif à base de MobileNetV2 entraîné avec TensorFlow. Pipeline complet d'ingestion d'images, normalisation de texture foliaire, data augmentation et inférence servie via API Python REST légère.",
@@ -1274,10 +1148,10 @@ const projectDetailsData = {
       "Caméra Smartphone / Web HD",
       "Conteneur Docker d'Inférence API"
     ],
-    challenge: "Maintenir une précision de prédiction supérieure à 95% malgré les variations de luminosité, d'angles de prise de vue et d'arrière-plans complexes.",
+    challenge: "Maintenir une bonne précision de prédiction malgré les variations de luminosité, d'angles de prise de vue et d'arrière-plans complexes.",
     solution: "Entraînement sous TensorFlow d'une architecture CNN avec techniques de Data Augmentation et Transfer Learning (MobileNetV2 pour exécution légère). Déploiement d'un tableau de bord intuitif proposant des traitements ciblés.",
     specs: ["TensorFlow & Keras", "Convolutional Neural Networks (CNN)", "Python", "Data Augmentation", "Transfer Learning", "Dashboard Web", "FastAPI"],
-    metrics: "Exactitude globale (Accuracy) 95.4% • Inférence moyenne en 120ms • 14 pathologies foliaires reconnues.",
+    metrics: "Classification des maladies à partir d'une photo • Modèle léger MobileNetV2 • Code source public.",
     githubUrl: "https://github.com/fedihaddad/modeleai"
   },
   'smart-house': {
@@ -1285,7 +1159,7 @@ const projectDetailsData = {
     badge: "Domotique Avancée",
     category: "IoT & Systèmes Embarqués",
     image: "smart-house.webp",
-    status: "Maquette 3 Étages 100% Opérationnelle",
+    status: "Maquette Domotique 3 Étages",
     role: "Développeur Hardware & IoT",
     org: "Smart Home Building",
     arch: "ESP32, RFID, Multi-Capteurs",
@@ -1309,10 +1183,10 @@ const projectDetailsData = {
       "Capteurs Gaz MQ-2 & Capteur de Flamme",
       "Servomoteurs SG90 Micro"
     ],
-    challenge: "Gérer simultanément des dizaines de capteurs et actionneurs sans blocage CPU sur microcontrôleur.",
+    challenge: "Gérer simultanément de nombreux capteurs et actionneurs sans blocage CPU sur microcontrôleur.",
     solution: "Architecture multitâche coopérative avec ESP32 et Arduino Uno communiquant via bus I2C/UART, connectée à une application mobile pour le monitoring et le pilotage manuel à distance.",
     specs: ["ESP32 & Arduino Uno", "Lecteur RFID RC522", "Capteur de pluie & servomoteur", "Capteurs Gaz MQ-2 & Flamme", "Moteur Pas-à-Pas (Ascenseur)", "App Mobile", "Bus I2C / UART"],
-    metrics: "3 étages domotisés synchronisés • Temps de réponse ascenseur < 200ms • Zéro faux positif incendie.",
+    metrics: "Maquette 3 étages • Ascenseur motorisé • Garage RFID • Alertes gaz et flamme • Balcon anti-pluie.",
     githubUrl: null
   },
   'autonomous-car': {
@@ -1320,16 +1194,16 @@ const projectDetailsData = {
     badge: "Robotique Embarquée",
     category: "Robotique & Embarqué",
     image: "autonomous-car.webp",
-    status: "Zéro Collision • Réactivité < 50ms",
+    status: "Évitement d'Obstacles Autonome",
     role: "Développeur C++ Embarqué",
     org: "Robotique Mobile",
     arch: "Arduino Uno & Capteurs Ultrasons",
     cpu: "ATmega328P (16 MHz)",
     proto: "Signaux PWM, GPIO, Impulsion Écho",
-    validation: "Zéro Latence Détectée",
+    validation: "Évitement réactif en C++",
     description: "Véhicule autonome miniature capable de se déplacer à vive allure en évitant les collisions. Équipé d'un capteur ultrasonique monté sur servomoteur pour scanner la route à 180°.",
     requirements: [
-      "Déplacement autonome haute vitesse sans collision avec l'environnement ou les obstacles mobiles.",
+      "Déplacement autonome avec évitement des obstacles fixes et mobiles.",
       "Balayage panoramique à 180° par capteur ultrasonique motorisé pour cartographie de proximité.",
       "Algorithme réactif de marche arrière et dégagement automatique en cas d'impasse."
     ],
@@ -1342,10 +1216,10 @@ const projectDetailsData = {
       "4x Moteurs CC avec Réducteurs",
       "Châssis Robotique 4WD"
     ],
-    challenge: "Prendre des décisions de trajectoire en moins de 50 millisecondes pour éviter les obstacles à haute vitesse.",
+    challenge: "Prendre rapidement des décisions de trajectoire pour éviter les obstacles en mouvement.",
     solution: "Algorithme d'évitement adaptatif écrit en C++ embarqué mesurant les distances gauche/centre/droite avant de calculer l'angle optimal de braquage et la régulation PWM des moteurs.",
     specs: ["Arduino Uno", "Capteur Ultrasonique HC-SR04", "Servomoteur SG90", "Driver Moteur L298N", "C++ Embarqué", "Régulation PWM"],
-    metrics: "Temps de réaction < 45ms • Distance de sécurité maintenue : 25cm • Autonomie sur batterie 2h30.",
+    metrics: "Balayage ultrason à 180° • Marche arrière automatique en cas d'impasse • Vitesse régulée par PWM.",
     githubUrl: null
   },
   'bluetooth-car': {
@@ -1378,7 +1252,7 @@ const projectDetailsData = {
     challenge: "Éliminer la latence de commande Bluetooth tout en assurant un arrêt d'urgence automatique en cas de rupture de signal.",
     solution: "Module Bluetooth HC-05 connecté en liaison série UART avec protocole de trames légères et watchdog de sécurité pour neutraliser les moteurs si la connexion est perdue.",
     specs: ["Arduino Uno", "Module HC-05 Bluetooth", "Châssis 4WD", "Pont en H L298N", "App Android Personnalisée", "UART", "Contrôle PWM"],
-    metrics: "Latence commande < 25ms • Portée sans fil 15 mètres • Sécurité Watchdog 100% active.",
+    metrics: "Pilotage depuis un smartphone • Arrêt automatique en cas de perte de signal.",
     githubUrl: null
   }
 };
@@ -1450,7 +1324,7 @@ function openProjectModal(projectId) {
   const protoEl = document.getElementById('modalSpecProto');
   const validEl = document.getElementById('modalSpecValid');
 
-  if (roleEl) roleEl.textContent = data.role || 'Software & Robotics Engineer';
+  if (roleEl) roleEl.textContent = data.role || 'Développeur';
   if (orgEl) orgEl.textContent = data.org || 'DigiGrowing / ISIMA';
   if (archEl) archEl.textContent = data.arch || 'Système Modulaire';
   if (cpuEl) cpuEl.textContent = data.cpu || 'Unité Embarquée Dédiée';
@@ -1568,95 +1442,11 @@ function initProjectModal() {
   }
 }
 
-// Live IoT Telemetry Simulator (Real-time demo for recruiters)
-function initTelemetrySimulator() {
-  try {
-    const tempValEl = document.getElementById('telemetryTemp');
-    const humidValEl = document.getElementById('telemetryHumid');
-    const heapValEl = document.getElementById('telemetryHeap');
-    const pingValEl = document.getElementById('telemetryPing');
-    const rawStreamEl = document.getElementById('telemetryRawStream');
-    const relayBtn = document.getElementById('telemetryRelayBtn');
-
-    if (!tempValEl || !humidValEl || !heapValEl || !pingValEl || !rawStreamEl) return;
-
-    let relayState = false;
-    let baseTemp = 24.6;
-    let baseHumid = 52.4;
-
-    function updateTelemetry() {
-      // Small realistic jitter
-      const temp = (baseTemp + (Math.random() * 0.8 - 0.4)).toFixed(1);
-      const humid = Math.round(baseHumid + (Math.random() * 2 - 1));
-      const heap = Math.round(284 + (Math.random() * 6 - 3));
-      const ping = Math.round(18 + (Math.random() * 8 - 4));
-
-      tempValEl.textContent = temp;
-      humidValEl.textContent = humid;
-      heapValEl.textContent = heap;
-      pingValEl.textContent = ping;
-
-      const rawJson = `{"dev":"ESP32-S3","temp":${temp},"rh":${humid},"heap_kb":${heap},"relay_g21":${relayState ? 1 : 0},"ping_ms":${ping}}`;
-      rawStreamEl.textContent = rawJson;
-    }
-
-    setInterval(updateTelemetry, 2500);
-
-    if (relayBtn) {
-      relayBtn.addEventListener('click', () => {
-        relayState = !relayState;
-        relayBtn.classList.toggle('active', relayState);
-        const icon = relayBtn.querySelector('i');
-        const text = relayBtn.querySelector('span');
-
-        if (relayState) {
-          if (icon) icon.className = 'fas fa-lightbulb';
-          if (text) text.textContent = 'Relais GPIO21 : ON';
-        } else {
-          if (icon) icon.className = 'far fa-lightbulb';
-          if (text) text.textContent = 'Relais GPIO21 : OFF';
-        }
-        updateTelemetry();
-      });
-    }
-  } catch (err) {
-    console.error('Error initializing telemetry simulator:', err);
-  }
-}
-
 // ============================================================================
 // AXEL 60 FPS HTML5 CANVAS KINEMATICS SIMULATOR & INTERACTIVE PLAYGROUND
 // ============================================================================
 function initAxelPlayground() {
   // Deprecated 2D arm simulator removed - AXEL is a semi-humanoid robot with 23 DOF
-}
-
-// 5 Core Engineering Pillars Tab Navigation
-function initAxelTabs() {
-  try {
-    const tabBtns = document.querySelectorAll('.axel-tab-btn');
-    const tabPanes = document.querySelectorAll('.axel-tab-pane');
-
-    if (!tabBtns.length || !tabPanes.length) return;
-
-    tabBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        tabBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-
-        const targetId = btn.getAttribute('data-tab');
-        tabPanes.forEach(pane => {
-          if (pane.id === targetId) {
-            pane.classList.add('active');
-          } else {
-            pane.classList.remove('active');
-          }
-        });
-      });
-    });
-  } catch (err) {
-    console.error('Error initializing AXEL tabs:', err);
-  }
 }
 
 // Friendly Mascot Floating Tooltip & Hero Wave Interactions
