@@ -14,7 +14,7 @@ Bienvenue sur le dépôt de mon portfolio professionnel. Je suis un passionné d
   - Intégration SEO & Open Graph pour le partage social
 
 ## 🎓 Parcours Académique
-- **Mastère Expert Réseau :** en cours (depuis 2026)
+- **Mastère Expert Réseau :** ISIMA, en cours (depuis 2026)
 - **ISIMA :** Licence en IoT et Systèmes Embarqués (Diplômé en juin 2026)
 - **Baccalauréat :** Informatique (2023)
 

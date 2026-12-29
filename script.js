@@ -414,7 +414,7 @@ Speak in the third person as Fedi's AI assistant (e.g. "Fedi a développé...", 
 
 Fedi's Key Information:
 - Role: IoT & Embedded Systems Developer
-- Education: currently studying for a "Mastère Expert Réseau" (networks, since 2026); Licence in IoT & Embedded Systems from ISIMA (Graduated June 2026), Baccalaureate in Computer Science (2023).
+- Education: currently studying for a "Mastère Expert Réseau" (networks, at ISIMA, since 2026); Licence in IoT & Embedded Systems from ISIMA (Graduated June 2026), Baccalaureate in Computer Science (2023).
 - Flagship Project: AXEL Robot (June 2026 PFE at DigiGrowing) - Modular intelligent semi-humanoid robot with ROS2, Computer Vision, MoveIt, NLP / Gemini API. Won 1st Prize for Best Project at ISIMA Innovation Competition.
 - EdTech & Web Platform: BideyaBoost (bideyaboost.tn) - Interactive educational orientation and career guidance platform for Tunisian students developed with Next.js, React, TypeScript, Tailwind CSS and AWS Cloud.
 - Other Projects: 3-Floor Smart House (RFID, ESP32, elevator, mobile dashboard), Autonomous Ultrasonic Obstacle-Avoiding Car, Bluetooth Controlled Car, Plant Disease Detection AI (CNN/TensorFlow), RFID Access Control System (QuetraTech), IoT Health Monitoring System.
@@ -539,7 +539,7 @@ Fedi's Key Information:
           embedded: `⚡ Systèmes Embarqués & Hardware:\n• Microcontrôleurs : ESP32 (WiFi/BLE), STM32 (ARM Cortex), Arduino Uno/Mega, Raspberry Pi 4.\n• Conception et câblage électronique, capteurs industriels (ultrasons, RFID, gaz, température, LIDAR).\n• FPGA et architectures matérielles.`,
           projects: `🚀 Projets majeurs:\n1️⃣ Robot AXEL (PFE DigiGrowing) - ROS2 & IA (1er Prix)\n2️⃣ Plateforme BideyaBoost (bideyaboost.tn) - Orientation & EdTech\n3️⃣ Surveillance Santé IoT (MQTT & ESP32)\n4️⃣ Maison Intelligente 3 Étages (Arduino + ESP32 + RFID)\n5️⃣ IA Diagnostic Plantes (CNN/TensorFlow)\n6️⃣ Robot Autonome SLAM & Navigation`,
           experience: `💼 Expérience de Fedi:\n• DigiGrowing (2026): Développeur Robotique & IA (Robot AXEL)\n• QuetraTech (2025): Développeur IoT & Full-Stack (Système RFID & Facturation)`,
-          education: `🎓 Formation:\n• Mastère Expert Réseau (en cours, depuis 2026)\n• Licence IoT & Systèmes Embarqués - ISIMA (Diplômé Juin 2026, mention Très Bien, PFE : 19,5/20)\n• Baccalauréat en Informatique (2023)\n• Certifié Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
+          education: `🎓 Formation:\n• Mastère Expert Réseau - ISIMA (en cours, depuis 2026)\n• Licence IoT & Systèmes Embarqués - ISIMA (Diplômé Juin 2026, mention Très Bien, PFE : 19,5/20)\n• Baccalauréat en Informatique (2023)\n• Certifié Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
           certifications: `🏆 Certifications obtenues:\n• Certified Hashgraph Developer (The Hashgraph Association, Déc 2024)\n• Multi-GPU Deep Learning & Fundamentals (NVIDIA DLI, 2025)\n• AWS IoT Core Certification (Amazon Web Services, 2024)\n• Membre Actif Enactus Tunisia (2024-2025)`,
           contact: `📧 Contactez Fedi:\n• Email: fedihaddad76@gmail.com\n• Téléphone: +216 58 666 779\n• Localisation: Tunis, Tunisie\n• LinkedIn: linkedin.com/in/fedi-haddad-aa59aa243/`,
           default: `Je suis l'assistant IA de Fedi. Posez-moi des questions sur ses compétences en IoT, son robot AXEL, ses projets ou son contact !`
@@ -555,7 +555,7 @@ Fedi's Key Information:
           embedded: `⚡ Embedded Systems:\n• Hardware: ESP32, STM32 ARM Cortex, Arduino Uno/Mega, Raspberry Pi.\n• Sensors: LIDAR, ultrasonic, RFID RC522, gas/temp, motor drivers.\n• FPGA and digital electronics.`,
           projects: `🚀 Major Projects:\n1️⃣ Semi-Humanoid Robot AXEL (1st Prize Winner)\n2️⃣ BideyaBoost Platform (bideyaboost.tn) - EdTech & Career Guidance\n3️⃣ IoT Health Monitoring (MQTT & ESP32)\n4️⃣ 3-Floor Smart House (RFID, ESP32)\n5️⃣ Plant Disease AI (CNN)\n6️⃣ Autonomous SLAM Mobile Robot`,
           experience: `💼 Experience:\n• DigiGrowing (2026): Robotics & AI Developer\n• QuetraTech (2025): IoT & Full-Stack Developer`,
-          education: `🎓 Education:\n• Master's-level program, Network Expert - "Mastère Expert Réseau" (in progress, since 2026)\n• Bachelor's in IoT & Embedded Systems - ISIMA (2026, with honours "Très Bien", final project: 19.5/20)\n• Certified Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
+          education: `🎓 Education:\n• Master's-level program, Network Expert - "Mastère Expert Réseau" - ISIMA (in progress, since 2026)\n• Bachelor's in IoT & Embedded Systems - ISIMA (2026, with honours "Très Bien", final project: 19.5/20)\n• Certified Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
           certifications: `🏆 Certifications:\n• Certified Hashgraph Developer (The Hashgraph Association, Dec 2024)\n• Multi-GPU Deep Learning & Fundamentals (NVIDIA DLI, 2025)\n• AWS IoT Core (Amazon Web Services, 2024)\n• Active Enactus Member (2024-2025)`,
           contact: `📧 Contact Fedi:\n• Email: fedihaddad76@gmail.com\n• Phone: +216 58 666 779\n• Location: Tunis, Tunisia`,
           default: `I am Fedi's AI Assistant. Ask me about his IoT skills, AXEL robot, projects, or contact info!`
