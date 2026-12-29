@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 7 88 88" role="img" aria-label="Fedi Haddad">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+    <clipPath id="c"><circle cx="60" cy="51" r="44"/></clipPath>
+    <clipPath id="f"><path id="fp" d="M38 44c0-14 9-20 22-20s22 6 22 20v12c0 15-10 26-22 26S38 71 38 56z"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="120" height="120" fill="url(#bg)"/>
+    <!-- suit, shirt, tie -->
+    <path d="M10 124c0-22 12-31 32-35h36c20 4 32 13 32 35z" fill="#171a24"/>
+    <path d="M45 86l15 36 15-36z" fill="#fff"/>
+    <path d="M56 97h8l3 25H53z" fill="#1e3a7a"/><path d="M55 91h10l-2 7h-6z" fill="#274a96"/>
+    <path d="M43 86l-8 12 9 4-3 5 18 17zM77 86l8 12-9 4 3 5-18 17z" fill="#262a38"/>
+    <!-- neck and collar -->
+    <path d="M49 72h22v13c0 5-6 9-11 9s-11-4-11-9z" fill="#d99f7c"/>
+    <path d="M47 82l13 11-8 8-9-14zM73 82L60 93l8 8 9-14z" fill="#fff"/>
+    <g>
+      <ellipse cx="37" cy="54" rx="5" ry="7" fill="#e3a987"/><ellipse cx="83" cy="54" rx="5" ry="7" fill="#e3a987"/>
+      <path d="M38 44c0-14 9-20 22-20s22 6 22 20v12c0 15-10 26-22 26S38 71 38 56z" fill="#f2c0a0"/>
+      <!-- beard -->
+      <g clip-path="url(#f)"><path d="M36 50h4c1 8 3 12 8 13 3-3 7-4 12-4s9 1 12 4c5-1 7-5 8-13h4v36H36z" fill="#1c1a1e"/>
+        <path d="M50 66c3-2 17-2 20 0 0 6-4 9-10 9s-10-3-10-9z" fill="#f2c0a0"/></g>
+      <path d="M48 65c3-5 8-5 12-3 4-2 9-2 12 3-4-1-8-1-12-1s-8 0-12 1z" fill="#1c1a1e"/>
+      <path d="M52.5 67h15c-1 5-4 7-7.5 7s-6.5-2-7.5-7z" fill="#8c2f39"/><path d="M53 67h14l-.8 2.400H53.800z" fill="#fff"/>
+      <path d="M59 52c-1 4-3 6-2 7 1 1.2 5 1.2 6 0" fill="none" stroke="#cf9270" stroke-width="1.8" stroke-linecap="round"/>
+      <g><ellipse cx="50" cy="51" rx="4.6" ry="3.5" fill="#fff"/><ellipse cx="70" cy="51" rx="4.6" ry="3.5" fill="#fff"/><circle cx="50.5" cy="51.2" r="2.8" fill="#2b1a12"/><circle cx="69.5" cy="51.2" r="2.8" fill="#2b1a12"/><circle cx="51.5" cy="50" r="1" fill="#fff"/><circle cx="70.5" cy="50" r="1" fill="#fff"/></g>
+      <path d="M43 44c4-3.5 9-3.5 13-1M77 44c-4-3.5-9-3.5-13-1" fill="none" stroke="#1c1a1e" stroke-width="3.2" stroke-linecap="round"/>
+      <!-- curly hair -->
+      <g fill="#1c1a1e"><path d="M37 50c-2-14 2-28 23-28s25 14 23 28c-2-3-3-8-4-13-10-4-28-4-38 0-1 5-2 10-4 13z"/><circle cx="41" cy="31" r="6.5"/><circle cx="47" cy="23" r="7"/><circle cx="56" cy="19" r="7.5"/><circle cx="66" cy="19.5" r="7.5"/><circle cx="74" cy="24" r="7"/><circle cx="79.5" cy="32" r="6.5"/><circle cx="48" cy="33" r="5"/><circle cx="57" cy="32" r="5.5"/><circle cx="66" cy="32.5" r="5"/><circle cx="73" cy="34" r="4.5"/></g>
+      <g fill="none" stroke="#45414c" stroke-width="1.5" stroke-linecap="round"><path d="M44 26c1-3 5-4 7-2M55 18c2-3 6-2 7 0M67 21c3-2 6 0 6 3M51 30c2-2 5-1 6 1M64 29c2-1 5 0 5 2"/></g>
+    </g>
+  </g>
+</svg>
