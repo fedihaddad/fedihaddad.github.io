@@ -517,7 +517,7 @@ Speak in the third person as Fedi's AI assistant (e.g. "Fedi a développé...", 
 
 Fedi's Key Information:
 - Role: IoT & Embedded Systems Developer / Computer Engineer
-- Education: Licence in IoT & Embedded Systems from ISIMA (Graduated June 2026), Baccalaureate in Computer Science (2023).
+- Education: currently studying for a "Mastère Expert Réseau" (networks, since 2026); Licence in IoT & Embedded Systems from ISIMA (Graduated June 2026), Baccalaureate in Computer Science (2023).
 - Flagship Project: AXEL Robot (June 2026 PFE at DigiGrowing) - Modular intelligent semi-humanoid robot with ROS2, Computer Vision, MoveIt, NLP / Gemini API. Won 1st Prize for Best Project at ISIMA Innovation Competition.
 - EdTech & Web Platform: BideyaBoost (bideyaboost.tn) - Interactive educational orientation and career guidance platform for Tunisian students developed with Next.js, React, TypeScript, Tailwind CSS and AWS Cloud.
 - Other Projects: 3-Floor Smart House (RFID, ESP32, elevator, mobile dashboard), Autonomous Ultrasonic Obstacle-Avoiding Car, Bluetooth Controlled Car, Plant Disease Detection AI (CNN/TensorFlow), RFID Access Control System (QuetraTech), IoT Health Monitoring System.
@@ -574,23 +574,59 @@ Fedi's Key Information:
       return getStaticResponse(query);
     }
 
+    // Keywords per topic, compared with whole words ("email" must not match "ai").
+    // A final * accepts any ending. When two topics match equally, the first one wins.
+    const TOPICS = [
+      ['axel', 'axel digigrowing humanoid* semi-humanoid* pfe اكسل'],
+      ['contact', 'contact* email* mail* courriel telephone* phone numero joindre adresse address linkedin disponib* availab* recrut* embauch* hire habite* localisation location اتصال اتصل تواصل هاتف بريد ايميل'],
+      ['certifications', 'certif* nvidia hashgraph hedera enactus شهاد*'],
+      ['experience', 'experience* stage* internship* quetratech travaille* worked خبر* تدريب'],
+      ['education', 'formation* education isima licence master* mastere* reseau* network* diplom* degree etude* etudi* study* studies studied universit* bac baccalaureat دراسه دراسة تعليم جامعه جامعة'],
+      ['projects', 'bideyaboost bidayaboost maison* house voiture* cars sante health plante* plant* agriculture مشروع منزل سياره سيارة'],
+      ['robotics', 'robot robots robotique* robotic* ros ros2 moveit slam lidar navigation rviz روبوت روبوتات'],
+      ['iot', 'iot mqtt lora lorawan zigbee bluetooth ble aws rfid انترنت'],
+      ['ai', 'ia ai intelligence_artificielle artificial_intelligence deep_learning machine_learning tensorflow cnn vision opencv ذكاء'],
+      ['embedded', 'arduino esp32 stm32 raspberry fpga embarque* embedded microcontrol* مدمجه مدمجة'],
+      ['programming', 'python java c++ javascript typescript rust golang programm* langage* language* code coder coding برمجه برمجة'],
+      ['projects', 'projet* project* realisation* مشاريع*'],
+      ['skills', 'competence* skill* maitrise* مهار*'],
+      ['intro', 'qui_est qui_es who_is who_are presente* introduce about_fedi parle_moi_de_fedi من_هو من_انت']
+    ];
+
+    function normalizeText(text) {
+      const words = text
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/\p{M}/gu, '')
+        .replace(/\bj['’\s]?ai\b/g, ' ') // French "j'ai" is not "AI"
+        .split(/[^\p{L}\p{N}+]+/u)
+        .filter(Boolean)
+        .map(word => word.replace(/^(وال|بال|ال|لل)(?=.{3})/, ''));
+      return ` ${words.join(' ')} `;
+    }
+
+    function matchesKeyword(text, keyword) {
+      const isPrefix = keyword.endsWith('*');
+      const needle = normalizeText(keyword.replace('*', '').replace(/_/g, ' ')).trimEnd();
+      return text.includes(isPrefix ? needle : `${needle} `);
+    }
+
+    function findTopic(query) {
+      const text = normalizeText(query);
+      let best = 'default';
+      let bestScore = 0;
+      TOPICS.forEach(([topic, keywords]) => {
+        const score = keywords.split(' ').filter(keyword => matchesKeyword(text, keyword)).length;
+        if (score > bestScore) {
+          best = topic;
+          bestScore = score;
+        }
+      });
+      return best;
+    }
+
     function getStaticResponse(query) {
-      const q = query.toLowerCase();
-      const currentLang = localStorage.getItem('language') || 'fr';
-      if (q.match(/axel|digigrowing|humanoïde|humanoid|pfe|robot.*semi/)) return getResponse(currentLang, 'axel');
-      if (q.match(/qui|who|من|fedi|présente|present/)) return getResponse(currentLang, 'intro');
-      if (q.match(/python|java|c\+\+|javascript|rust|go|programmation|language/)) return getResponse(currentLang, 'programming');
-      if (q.match(/iot|mqtt|lora|lorawan|zigbee|bluetooth|ble|aws.*iot/)) return getResponse(currentLang, 'iot');
-      if (q.match(/ia|ai|deep.*learning|machine.*learning|tensorflow|cnn|vision|opencv/)) return getResponse(currentLang, 'ai');
-      if (q.match(/robot|robotique|روبوت|ros|ros2|moveit|slam|navigation|rviz/)) return getResponse(currentLang, 'robotics');
-      if (q.match(/arduino|esp32|stm32|raspberry|embarqué|embedded|microcontrôleur/)) return getResponse(currentLang, 'embedded');
-      if (q.match(/compétence|skill|مهارات/)) return getResponse(currentLang, 'skills');
-      if (q.match(/projet|project|مشاريع|maison|car|voiture|santé/)) return getResponse(currentLang, 'projects');
-      if (q.match(/expérience|experience|stage|quetratech|خبرة/)) return getResponse(currentLang, 'experience');
-      if (q.match(/formation|education|isima|licence|bac|دراسة|تعليم/)) return getResponse(currentLang, 'education');
-      if (q.match(/certification|certificate|nvidia|hashgraph|hedera|enactus|شهادات/)) return getResponse(currentLang, 'certifications');
-      if (q.match(/contact|email|téléphone|phone|adresse|linkedin|اتصال/)) return getResponse(currentLang, 'contact');
-      return getResponse(currentLang, 'default');
+      return getResponse(localStorage.getItem('language') || 'fr', findTopic(query));
     }
 
     function getResponse(lang, type) {
@@ -602,12 +638,12 @@ Fedi's Key Information:
           programming: `💻 Langages maîtrisés par Fedi:\n• C/C++ : Programmation bas niveau, microcontrôleurs et nœuds ROS2 temps réel.\n• Python : Intelligence Artificielle, Deep Learning (TensorFlow/Keras), Computer Vision et scripts robotiques.\n• JavaScript / TypeScript : Dashboards interactifs IoT, Node.js et React.\n• Java, Rust & Go : Algorithmique et architectures logicielles distribuées.`,
           iot: `📡 Expertise IoT & Connectivité:\n• Protocoles : MQTT, LoRaWAN, BLE (Bluetooth Low Energy), Zigbee, WiFi, NB-IoT.\n• Cloud IoT : Amazon AWS IoT Core, intégration broker et télémétrie temps réel.\n• Réalisations : Système de surveillance médicale, maison intelligente 3 étages, contrôle d'accès industriel RFID.`,
           ai: `🧠 Intelligence Artificielle & Deep Learning:\n• Détection de maladies des plantes par réseaux convolutionnels (CNN/TensorFlow).\n• Vision par ordinateur sous OpenCV pour navigation et détection d'objets.\n• Modèles multimodaux et LLMs (Gemini API) intégrés sur robot interactif.`,
-          robotics: `🦾 Robotique & ROS2:\n• AXEL : Robot semi-humanoïde sous ROS2 Humble avec MoveIt et RViz.\n• Robot mobile autonome avec cartographie SLAM 2D/3D et LIDAR.\n• Cinématique directe/inverse et évitement dynamique d'obstacles.`,
+          robotics: `🦾 Robotique & ROS2:\n• AXEL : Robot semi-humanoïde sous ROS 2 Jazzy avec MoveIt et RViz.\n• Robot mobile autonome avec cartographie SLAM 2D/3D et LIDAR.\n• Cinématique directe/inverse et évitement dynamique d'obstacles.`,
           embedded: `⚡ Systèmes Embarqués & Hardware:\n• Microcontrôleurs : ESP32 (WiFi/BLE), STM32 (ARM Cortex), Arduino Uno/Mega, Raspberry Pi 4.\n• Conception et câblage électronique, capteurs industriels (ultrasons, RFID, gaz, température, LIDAR).\n• FPGA et architectures matérielles.`,
           projects: `🚀 Projets majeurs:\n1️⃣ Robot AXEL (PFE DigiGrowing) - ROS2 & IA (1er Prix)\n2️⃣ Plateforme BideyaBoost (bideyaboost.tn) - Orientation & EdTech\n3️⃣ Surveillance Santé IoT (MQTT & ESP32)\n4️⃣ Maison Intelligente 3 Étages (Arduino + ESP32 + RFID)\n5️⃣ IA Diagnostic Plantes (CNN/TensorFlow)\n6️⃣ Robot Autonome SLAM & Navigation`,
           experience: `💼 Expérience de Fedi:\n• DigiGrowing (2026): Développeur Robotique & IA (Robot AXEL)\n• QuetraTech (2025): Développeur IoT & Full-Stack (Système RFID & Facturation)`,
-          education: `🎓 Formation:\n• Licence IoT & Systèmes Embarqués - ISIMA (Diplômé Juin 2026)\n• Baccalauréat en Informatique (2023)\n• Certifié Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
-          certifications: `🏆 Certifications obtenues:\n• Certified Hashgraph Developer (The Hashgraph Association, Déc 2024)\n• Multi-GPU Deep Learning & Fundamentals (NVIDIA DLI, 2024)\n• AWS IoT Core Certification (Amazon Web Services, 2024)\n• Membre Actif Enactus Tunisia (2024-2025)`,
+          education: `🎓 Formation:\n• Mastère Expert Réseau (en cours, depuis 2026)\n• Licence IoT & Systèmes Embarqués - ISIMA (Diplômé Juin 2026)\n• Baccalauréat en Informatique (2023)\n• Certifié Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
+          certifications: `🏆 Certifications obtenues:\n• Certified Hashgraph Developer (The Hashgraph Association, Déc 2024)\n• Multi-GPU Deep Learning & Fundamentals (NVIDIA DLI, 2025)\n• AWS IoT Core Certification (Amazon Web Services, 2024)\n• Membre Actif Enactus Tunisia (2024-2025)`,
           contact: `📧 Contactez Fedi:\n• Email: fedihaddad76@gmail.com\n• Téléphone: +216 58 666 779\n• Localisation: Tunis, Tunisie\n• LinkedIn: linkedin.com/in/fedi-haddad-aa59aa243/`,
           default: `Je suis l'assistant IA de Fedi. Posez-moi des questions sur ses compétences en IoT, son robot AXEL, ses projets ou son contact !`
         },
@@ -618,12 +654,12 @@ Fedi's Key Information:
           programming: `💻 Programming Languages:\n• C/C++: Low-level embedded firmware and real-time ROS2 nodes.\n• Python: Deep Learning (TensorFlow/Keras), OpenCV, and robotics pipelines.\n• JavaScript/TS: Web dashboards, Node.js, and React.\n• Java, Rust & Go: Algorithms and backend architectures.`,
           iot: `📡 IoT & Connectivity Expertise:\n• Protocols: MQTT, LoRaWAN, Bluetooth Low Energy (BLE), Zigbee, WiFi.\n• Cloud IoT: AWS IoT Core, telemetry streams and device management.\n• Solutions: Smart telemetry, RFID access control, and 3-floor smart home.`,
           ai: `🧠 AI & Computer Vision:\n• Plant disease diagnostic CNN trained with TensorFlow.\n• Real-time OpenCV vision pipelines for object detection and obstacle avoidance.\n• Multimodal NLP using Gemini API for robot vocal interactions.`,
-          robotics: `🦾 Robotics & ROS2:\n• AXEL Semi-Humanoid Robot built with ROS2 Humble, MoveIt, and RViz.\n• Autonomous mobile robot with SLAM mapping and LIDAR navigation.\n• Kinematics, trajectory planning, and hardware integration.`,
+          robotics: `🦾 Robotics & ROS2:\n• AXEL Semi-Humanoid Robot built with ROS 2 Jazzy, MoveIt, and RViz.\n• Autonomous mobile robot with SLAM mapping and LIDAR navigation.\n• Kinematics, trajectory planning, and hardware integration.`,
           embedded: `⚡ Embedded Systems:\n• Hardware: ESP32, STM32 ARM Cortex, Arduino Uno/Mega, Raspberry Pi.\n• Sensors: LIDAR, ultrasonic, RFID RC522, gas/temp, motor drivers.\n• FPGA and digital electronics.`,
           projects: `🚀 Major Projects:\n1️⃣ Semi-Humanoid Robot AXEL (1st Prize Winner)\n2️⃣ BideyaBoost Platform (bideyaboost.tn) - EdTech & Career Guidance\n3️⃣ IoT Health Monitoring (MQTT & ESP32)\n4️⃣ 3-Floor Smart House (RFID, ESP32)\n5️⃣ Plant Disease AI (CNN)\n6️⃣ Autonomous SLAM Mobile Robot`,
           experience: `💼 Experience:\n• DigiGrowing (2026): Robotics & AI Developer\n• QuetraTech (2025): IoT & Full-Stack Developer`,
-          education: `🎓 Education:\n• Bachelor's in IoT & Embedded Systems - ISIMA (2026)\n• Certified Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
-          certifications: `🏆 Certifications:\n• Certified Hashgraph Developer (The Hashgraph Association, Dec 2024)\n• Multi-GPU Deep Learning & Fundamentals (NVIDIA DLI, 2024)\n• AWS IoT Core (Amazon Web Services, 2024)\n• Active Enactus Member (2024-2025)`,
+          education: `🎓 Education:\n• Master's-level program, Network Expert - "Mastère Expert Réseau" (in progress, since 2026)\n• Bachelor's in IoT & Embedded Systems - ISIMA (2026)\n• Certified Hashgraph Developer, NVIDIA DLI, AWS IoT Core`,
+          certifications: `🏆 Certifications:\n• Certified Hashgraph Developer (The Hashgraph Association, Dec 2024)\n• Multi-GPU Deep Learning & Fundamentals (NVIDIA DLI, 2025)\n• AWS IoT Core (Amazon Web Services, 2024)\n• Active Enactus Member (2024-2025)`,
           contact: `📧 Contact Fedi:\n• Email: fedihaddad76@gmail.com\n• Phone: +216 58 666 779\n• Location: Tunis, Tunisia`,
           default: `I am Fedi's AI Assistant. Ask me about his IoT skills, AXEL robot, projects, or contact info!`
         },
@@ -634,13 +670,13 @@ Fedi's Key Information:
           programming: `💻 لغات البرمجة:\n• C/C++: برمجة الأنظمة المدمجة وبروتوكولات ROS2 المباشرة.\n• Python: التعلم العميق (TensorFlow)، الرؤية الحاسوبية ومعالجة البيانات.\n• JavaScript: لوحات التحكم التفاعلية وNode.js.\n• Java, Rust & Go: الخوارزميات والأنظمة الموزعة.`,
           iot: `📡 إنترنت الأشياء والاتصال:\n• البروتوكولات: MQTT, LoRaWAN, BLE, Zigbee, WiFi.\n• الحوسبة السحابية: AWS IoT Core، إدارة الأجهزة وتدفق البيانات الحية.\n• الحلول: المنازل الذكية، التحكم بالوصول ومراقبة الصحة.`,
           ai: `🧠 الذكاء الاصطناعي والرؤية الحاسوبية:\n• نموذج CNN للكشف التلقائي عن أمراض النباتات.\n• رؤية حاسوبية في الوقت الفعلي عبر OpenCV لتجنب العوائق وتتبع الأجسام.\n• التفاعل الصوتي الذكي باستخدام نماذج Gemini.`,
-          robotics: `🦾 الروبوتات ونظام ROS2:\n• روبوت AXEL شبه البشري باستخدام ROS2 Humble وMoveIt.\n• روبوت الملاحة الذاتي وتقنية SLAM مع مستشعر LIDAR.\n• حساب المسارات والتحكم الميكانيكي في الأذرع.`,
+          robotics: `🦾 الروبوتات ونظام ROS2:\n• روبوت AXEL شبه البشري باستخدام ROS 2 Jazzy وMoveIt.\n• روبوت الملاحة الذاتي وتقنية SLAM مع مستشعر LIDAR.\n• حساب المسارات والتحكم الميكانيكي في الأذرع.`,
           embedded: `⚡ الأنظمة المدمجة والمعالجات:\n• المتحكمات: ESP32, STM32, Arduino, Raspberry Pi 4.\n• أجهزة الاستشعار: RFID, LIDAR, غاز, حرارة, محركات خطوية.\n• دوائر FPGA والإلكترونيات الرقمية.`,
           projects: `🚀 أبرز المشاريع:\n1️⃣ روبوت شبه بشري AXEL (فائز بالمركز الأول)\n2️⃣ منصة BideyaBoost (bideyaboost.tn) - التوجيه الجامعي وتكنولوجيا التعليم\n3️⃣ نظام مراقبة الصحة IoT (MQTT و ESP32)\n4️⃣ منزل ذكي بـ 3 طوابق (RFID + ESP32)\n5️⃣ ذكاء اصطناعي لتشخيص النباتات\n6️⃣ روبوت ملاحة ذاتية SLAM`,
           experience: `💼 الخبرة:\n• DigiGrowing (2026): مطور روبوتات وذكاء اصطناعي\n• QuetraTech (2025): مطور IoT وفول ستاك`,
-          education: `🎓 التعليم:\n• بكالوريوس إنترنت الأشياء والأنظمة المدمجة - ISIMA (2026)\n• شهادات معتمدة: Hashgraph, NVIDIA DLI, AWS IoT Core`,
-          certifications: `🏆 الشهادات المهنية:\n• مطور معتمد Hedera Hashgraph (ديسمبر 2024)\n• شهادات معهد NVIDIA للتعلم العميق (2024)\n• شهادة AWS IoT Core الاحترافية (2024)\n• عضو نشط في منظمة Enactus (2024-2025)`,
-          contact: `📧 اتصل بفادي:\n• البريد: fedihaddad76@gmail.com\n• الهاتف: 779 666 58 216+`,
+          education: `🎓 التعليم:\n• ماجستير مهني خبير شبكات - Mastère Expert Réseau (قيد الدراسة منذ 2026)\n• بكالوريوس إنترنت الأشياء والأنظمة المدمجة - ISIMA (2026)\n• شهادات معتمدة: Hashgraph, NVIDIA DLI, AWS IoT Core`,
+          certifications: `🏆 الشهادات المهنية:\n• مطور معتمد Hedera Hashgraph (ديسمبر 2024)\n• شهادات معهد NVIDIA للتعلم العميق (2025)\n• شهادة AWS IoT Core الاحترافية (2024)\n• عضو نشط في منظمة Enactus (2024-2025)`,
+          contact: `📧 اتصل بفادي:\n• البريد: fedihaddad76@gmail.com\n• الهاتف: \u2066+216 58 666 779\u2069`,
           default: `أنا مساعد فادي الذكي. اسألني عن مهاراته، روبوت AXEL، مشاريعه أو معلومات التواصل!`
         }
       };
@@ -1112,7 +1148,7 @@ const projectDetailsData = {
     solution: "Conception d'une architecture distribuée découplée : MoveIt 2 et RViz gèrent la cinématique inverse et la simulation d'évitement d'obstacles, ROSBridge assure le pont WebSocket asynchrone, Three.js restitue la posture 3D et les trajectoires planifiées, et un pipeline OpenCV/NLP traite les flux de perception sans impacter la cadence cinématique.",
     specs: ["Electron Desktop App", "React & TypeScript", "Tailwind CSS", "Three.js 3D Visualisation", "ROS 2 Jazzy", "ROSBridge WebSocket", "ws://axel.local:9090", "MoveIt 2 & RViz", "23 DOF Architecture", "Pick & Place Autonome", "Raspberry Pi 5", "Python & C++", "OpenCV Vision & Pose (17 Pts)", "Voix Darija Tunisienne 🇹🇳"],
     metrics: "🥇 1er Prix Compétition pour Meilleur Projet PFE • 23 Degrés de Liberté opérationnels • Latence WebSocket < 80ms • Endpoint ws://axel.local:9090 résilient • Précision NLP Darija 94%.",
-    githubUrl: "https://github.com/fedihaddad"
+    githubUrl: "https://github.com/fedihaddad/robot_studio"
   },
   bideyaboost: {
     title: "BideyaBoost — Plateforme d'Orientation Universitaire & Développement de Carrière",
@@ -1147,7 +1183,7 @@ const projectDetailsData = {
     solution: "Adoption d'une architecture Next.js / TypeScript modulaire, d'un design system fluide sous Tailwind CSS avec adaptation ergonomique mobile, et déploiement sur une infrastructure cloud AWS résiliente assurant performance et haute disponibilité.",
     specs: ["Next.js", "React", "TypeScript", "Tailwind CSS", "AWS Cloud", "Tests Psychométriques", "Orientation Académique", "Mentorat", "Trilingue (FR/AR/EN)", "bideyaboost.tn"],
     metrics: "Plateforme déployée et active (bideyaboost.tn) • Milliers d'étudiants accompagnés • Performance Lighthouse > 90 • Score psychométrique instantané.",
-    githubUrl: "https://bideyaboost.tn"
+    siteUrl: "https://bideyaboost.tn"
   },
   sante: {
     title: "Système IoT de Surveillance Santé & Signes Vitaux",
@@ -1179,7 +1215,7 @@ const projectDetailsData = {
     solution: "Mise en œuvre du protocole MQTT sécurisé over TLS avec un microcontrôleur ESP32 basse consommation, combiné à un serveur Node.js et une interface médicale responsive en React pour le personnel soignant.",
     specs: ["ESP32", "C / C++ Embarqué", "FreeRTOS", "MAX30102", "DS18B20", "MQTT / TLS", "Node.js", "React", "Alertes Webhooks"],
     metrics: "Latence de transmission < 150ms • Autonomie sur batterie > 18h • Précision oxymétrie de pouls SpO2 ±1.5%.",
-    githubUrl: "https://github.com/fedihaddad"
+    githubUrl: null
   },
   robot: {
     title: "Robot de Navigation Autonome & Cartographie SLAM",
@@ -1212,7 +1248,7 @@ const projectDetailsData = {
     solution: "Mise en œuvre de l'algorithme Gmapping et de la pile de navigation ROS (Nav2). Fusion de données odométriques et laser scan LIDAR pour un positionnement décimétrique précis.",
     specs: ["Raspberry Pi 4", "RPLIDAR 360°", "ROS Navigation (Nav2)", "SLAM Gmapping", "OpenCV", "Python", "TF2", "RViz"],
     metrics: "Précision cartographique < 3cm • Vitesse de navigation autonome 0.4 m/s • Taux de succès navigation 98%.",
-    githubUrl: "https://github.com/fedihaddad"
+    githubUrl: null
   },
   agriculture: {
     title: "IA de Diagnostic Phyto-Sanitaire des Plantes",
@@ -1242,7 +1278,7 @@ const projectDetailsData = {
     solution: "Entraînement sous TensorFlow d'une architecture CNN avec techniques de Data Augmentation et Transfer Learning (MobileNetV2 pour exécution légère). Déploiement d'un tableau de bord intuitif proposant des traitements ciblés.",
     specs: ["TensorFlow & Keras", "Convolutional Neural Networks (CNN)", "Python", "Data Augmentation", "Transfer Learning", "Dashboard Web", "FastAPI"],
     metrics: "Exactitude globale (Accuracy) 95.4% • Inférence moyenne en 120ms • 14 pathologies foliaires reconnues.",
-    githubUrl: "https://github.com/fedihaddad"
+    githubUrl: "https://github.com/fedihaddad/modeleai"
   },
   'smart-house': {
     title: "Maison Intelligente 3 Étages & Domotique",
@@ -1277,7 +1313,7 @@ const projectDetailsData = {
     solution: "Architecture multitâche coopérative avec ESP32 et Arduino Uno communiquant via bus I2C/UART, connectée à une application mobile pour le monitoring et le pilotage manuel à distance.",
     specs: ["ESP32 & Arduino Uno", "Lecteur RFID RC522", "Capteur de pluie & servomoteur", "Capteurs Gaz MQ-2 & Flamme", "Moteur Pas-à-Pas (Ascenseur)", "App Mobile", "Bus I2C / UART"],
     metrics: "3 étages domotisés synchronisés • Temps de réponse ascenseur < 200ms • Zéro faux positif incendie.",
-    githubUrl: "https://github.com/fedihaddad"
+    githubUrl: null
   },
   'autonomous-car': {
     title: "Voiture Autonome avec Capteurs Ultrasoniques",
@@ -1310,7 +1346,7 @@ const projectDetailsData = {
     solution: "Algorithme d'évitement adaptatif écrit en C++ embarqué mesurant les distances gauche/centre/droite avant de calculer l'angle optimal de braquage et la régulation PWM des moteurs.",
     specs: ["Arduino Uno", "Capteur Ultrasonique HC-SR04", "Servomoteur SG90", "Driver Moteur L298N", "C++ Embarqué", "Régulation PWM"],
     metrics: "Temps de réaction < 45ms • Distance de sécurité maintenue : 25cm • Autonomie sur batterie 2h30.",
-    githubUrl: "https://github.com/fedihaddad"
+    githubUrl: null
   },
   'bluetooth-car': {
     title: "Voiture Contrôlée par Bluetooth",
@@ -1343,7 +1379,7 @@ const projectDetailsData = {
     solution: "Module Bluetooth HC-05 connecté en liaison série UART avec protocole de trames légères et watchdog de sécurité pour neutraliser les moteurs si la connexion est perdue.",
     specs: ["Arduino Uno", "Module HC-05 Bluetooth", "Châssis 4WD", "Pont en H L298N", "App Android Personnalisée", "UART", "Contrôle PWM"],
     metrics: "Latence commande < 25ms • Portée sans fil 15 mètres • Sécurité Watchdog 100% active.",
-    githubUrl: "https://github.com/fedihaddad"
+    githubUrl: null
   }
 };
 
@@ -1391,8 +1427,20 @@ function openProjectModal(projectId) {
   // Links
   const gitBtn = document.getElementById('modalGithubBtn');
   const headerGitBtn = document.getElementById('modalHeaderGitBtn');
-  if (gitBtn) gitBtn.href = data.githubUrl || 'https://github.com/fedihaddad';
-  if (headerGitBtn) headerGitBtn.href = data.githubUrl || 'https://github.com/fedihaddad';
+  const projectUrl = data.githubUrl || data.siteUrl;
+  const linkIcon = data.githubUrl ? 'fab fa-github' : 'fas fa-external-link-alt';
+  [
+    [gitBtn, data.githubUrl ? 'Dépôt GitHub & Codes Sources' : 'Visiter le site'],
+    [headerGitBtn, data.githubUrl ? 'Dépôt GitHub' : 'Visiter le site']
+  ].forEach(([btn, label]) => {
+    if (!btn) return;
+    // Projects without a public repository or website show no link
+    btn.style.setProperty('display', projectUrl ? '' : 'none', projectUrl ? '' : 'important');
+    if (!projectUrl) return;
+    btn.href = projectUrl;
+    btn.title = label;
+    btn.innerHTML = `<i class="${linkIcon}"></i> <span>${label}</span>`;
+  });
 
   // Quick Specs Snapshot (Left Column)
   const roleEl = document.getElementById('modalSpecRole');
